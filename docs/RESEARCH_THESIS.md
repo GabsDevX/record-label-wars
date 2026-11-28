@@ -143,4 +143,33 @@ These references establish relevant prior work and public product capabilities; 
 - [MusicBrainz database schema](https://musicbrainz.org/doc/MusicBrainz_Database/Schema), a precedent for differentiated music entities.
 - Spotify, [Understanding recommendations](https://www.spotify.com/uk/safetyandprivacy/understanding-recommendations) and [Taste Profile](https://support.spotify.com/us/article/your-taste-profile/), public product documentation consulted on 28 November 2026. These describe available controls; they do not disclose a complete ranking algorithm.
 
+## 10. Open-source technology candidates
+
+The laboratory studies established free and open-source software as a way to reduce duplicated engineering effort and evaluate alternative implementations against a reproducible reference. The original CCE code remains independently developed under MIT. External components are attributed to their respective projects and copyright holders.
+
+The following projects are publicly available in the Spotify FOSS ecosystem. Their repository metadata and LICENSE files were inspected on 28 November 2026. They are technical references and candidates for evaluation, **not installed dependencies, implemented integrations or partnerships**.
+
+| Project | Verified repository license | Technical capability | Proposed use and status |
+|---|---|---|---|
+| [Voyager](https://github.com/spotify/voyager) | Apache-2.0 | Approximate nearest-neighbor retrieval for Python and Java | Candidate for future retrieval at scale; compare recall, latency and memory against exhaustive search |
+| [Annoy](https://github.com/spotify/annoy) | Apache-2.0 | Approximate nearest-neighbor indexing and disk-backed index loading | Comparative retrieval reference; evaluate against the same candidate set and distance definition |
+| [Luigi](https://github.com/spotify/luigi) | Apache-2.0 | Batch workflow orchestration and dependency resolution | Architectural reference for evidence-processing pipelines; no workflow dependency needed for Demo 02 |
+| [Confidence](https://github.com/spotify/confidence) | Apache-2.0 | Statistical analysis of A/B tests | Candidate for evaluation in engineering and listening studies; independently verify estimator assumptions and suitability |
+| [Basic Pitch](https://github.com/spotify/basic-pitch) | Apache-2.0 | Audio-to-MIDI transcription with pitch-bend detection | Future research reference for computational music descriptors, restricted to authorized audio and separately approved research |
+| [Pedalboard](https://github.com/spotify/pedalboard) | GPL-3.0 (repository metadata; GNU GPL v3 license text) | Digital audio processing | Future research reference; licensing and architectural review required before adoption or redistribution |
+
+### Integration principles
+
+The immediate 22-recording pilot does not require approximate search, distributed processing or acoustic analysis. Exhaustive scoring remains the reproducible retrieval baseline. If the catalog later grows, evaluate approximate retrieval using recall at k against exact results, runtime, memory, index construction cost and sensitivity to changing weights and eligibility filters. A retrieval library does not replace evidence checks, curatorial scoring or exact decision traces; approximate retrieval may omit valid candidates and must be identified as such.
+
+Workflow tools should only be adopted when the complexity of a measured workload justifies them. Statistical tools must match the study design, including sample structure, randomization, missingness and multiple comparisons. Audio-processing libraries do not establish historical identity or subjective expressiveness merely by extracting a signal feature.
+
+### Licensing and attribution
+
+Apache-2.0 code may generally be used in an MIT-licensed project while retaining the third-party license, applicable copyright and NOTICE material, and marking modified files as required. The original MIT license does not relicense third-party code. GPL-3.0 components require particular review of distribution and combination obligations; do not incorporate them into a distributed build until the maintainer approves a compatible licensing strategy.
+
+Before selecting a dependency, check the license at the exact version or commit, its transitive dependencies, model weights or datasets where applicable, and any required notices. Record versions and evaluation results. The availability of open-source code does not license music catalogs, proprietary recommendation systems, trademarks, streaming APIs or third-party data. No scraping, audio extraction or model training on streaming content is authorized.
+
+References to the original projects acknowledge their provenance; they do not imply sponsorship, endorsement or affiliation. This section is a technology watchlist, not a change to the approved roadmap or a commitment to integrate any library.
+
 **Research status:** all four hypotheses remain open. No benchmark, calibrated descriptor study, AD experiment or AI-assisted extraction study is reported as completed.

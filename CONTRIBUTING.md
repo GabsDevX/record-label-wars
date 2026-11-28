@@ -31,7 +31,7 @@ Artistic impressions are welcome and need no sources, provided they are presente
 - Mentioning an artist or platform does not indicate partnership, licensing, certification or endorsement. Future integrations depend on review of applicable terms and rights.
 - Submit only material that you can license or whose reuse is authorized.
 
-Artistic disagreements are welcome; personal attacks are not.
+Artistic disagreements are welcome; personal attacks are not. All participants are expected to follow the [Code of Conduct](CODE_OF_CONDUCT.md), which also explains how to handle disputes and report concerns.
 
 ---
 
