@@ -33,13 +33,15 @@ Two segments of the recording industry between 1971 and 1973: Philips/Polydor in
 
 ## AD, RLW and CCE
 
-The laboratory works with two listening formats that share a technical core:
+The aim of the project is a technology for creating, sharing and reproducing music-discovery experiences driven by explicit curatorial criteria. That technology is CCE; the experiences built on it are AD and RLW, and competition between record labels is the first of them.
+
+<img src="assets/editorial/identity-map.svg" alt="Intended architecture: the Record Label Wars laboratory hosts two experiences, AD and RLW, which rely on the CCE engine for identification, eligibility, association and matching; MusicBrainz, Spotify and Shazam are auxiliary sources and references." width="100%">
 
 - **AD — Associative Discovery:** discovery through explicit artistic, historical or cultural relationships between recordings, artists and contexts. In the original experimental design, a recording familiar to the listener serves as an anchor for an unfamiliar one. Rediscovering forgotten repertoire was proposed as a later extension.
 - **RLW — Record Label Wars:** curatorial matches with a defined scope, lineups, versioned rules and human judgment. *Wars* denotes artistic rivalry in a figurative sense; voting and scores are optional.
-- **CCE — Competitive Catalog Engine:** the core for eligibility, association and matching, still experimental. If it eventually becomes an independent API or library, it may acquire a name of its own without altering the laboratory's history.
+- **CCE — Competitive Catalog Engine:** the engine behind both, organized in four functions: identification, eligibility, association and matching. Eligibility and matching are implemented; identification and association are the next stages. If it eventually becomes an independent API or library, it may acquire a name of its own without altering the laboratory's history.
 
-The difficult part is translating a listener's intentions into explicit criteria without confusing musical affinity with artistic superiority. Labels, periods, recording versions and documentary evidence determine whether a recording may enter the lineup; descriptors and weights guide the choice of its counterpart.
+The difficult part is translating a listener's intentions into explicit criteria without confusing musical affinity with artistic superiority. Labels, periods, recording versions and documentary evidence determine whether a recording may enter the lineup; descriptors and weights guide the choice of its counterpart. MusicBrainz, Spotify and Shazam are auxiliary sources or references, each under its own terms; none of them is the product.
 
 ## Matching experiment
 
@@ -66,6 +68,7 @@ git clone https://github.com/GabsDevX/record-label-wars.git
 cd record-label-wars
 python src/matching.py
 python src/matching.py --threshold 50
+python src/eligibility.py --input experiments/rlw-002-eligibility.json
 python -m unittest discover -s tests -v
 ```
 
@@ -75,14 +78,16 @@ Another matrix in the same format can be evaluated with:
 python src/matching.py --matrix another-matrix.json
 ```
 
-## Ongoing research
+## Roadmap and ongoing research
 
-The next step is to document the relationships and eligibility of the 22 RLW-002 recordings, which serve as the pilot dataset. Two questions guide this work. First, whether curation supported by sources and persistent rules offers something a well-instructed conversational assistant does not. Second, whether listening in pairs, with or without a competitive framework, actually changes the discovery experience.
+Development follows the [Vol. I roadmap](docs/ROADMAP.md), which works over the 22 RLW-002 recordings as a pilot. The eligibility engine (Demo 01) is implemented; the next stage is catalog identity and evidence (Demo 02), followed by the association engine, the end-to-end curatorial flow, a small benchmark against a general-purpose assistant, and a listening interface. Two questions guide this work. First, whether curation supported by sources and persistent rules offers something a well-instructed conversational assistant does not. Second, whether listening in pairs, with or without a competitive framework, actually changes the discovery experience.
 
 | Document | Contents |
 |---|---|
 | [CONCEPT](docs/CONCEPT.md) | Project origins and principles |
 | [CURRENT_DIRECTION](docs/CURRENT_DIRECTION.md) | Current direction and decisions subsequent to the concept documents |
+| [ROADMAP](docs/ROADMAP.md) | Architecture, demo sequence and scope of Vol. I |
+| [ELIGIBILITY](docs/ELIGIBILITY.md) | Documentary eligibility engine (Demo 01) |
 | [RULES](docs/RULES.md) | Match rules |
 | [RESEARCH](docs/RESEARCH.md) | Methods, results, limitations and validation protocols |
 | [Experiments](experiments/README.md) | Match records and unresolved documentary questions |

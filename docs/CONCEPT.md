@@ -1,6 +1,6 @@
 <img src="../assets/editorial/concept.svg" alt="Project origins — context and principles" width="100%">
 
-[Home](../README.md) · [Origins](../docs/CONCEPT.md) · [Rules](../docs/RULES.md) · [Research](../docs/RESEARCH.md) · [Current direction](../docs/CURRENT_DIRECTION.md) · [Matches](../experiments/README.md) · [Contribute](../CONTRIBUTING.md)
+[Home](../README.md) · [Origins](../docs/CONCEPT.md) · [Rules](../docs/RULES.md) · [Research](../docs/RESEARCH.md) · [Current direction](../docs/CURRENT_DIRECTION.md) · [Roadmap](../docs/ROADMAP.md) · [Matches](../experiments/README.md) · [Contribute](../CONTRIBUTING.md)
 
 # Origins and principles
 

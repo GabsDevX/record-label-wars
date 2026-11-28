@@ -4,7 +4,7 @@ These instructions apply to any AI agent proposing or implementing changes in th
 
 ## Required reading
 
-Before proposing or implementing changes, read `README.md`, `docs/CURRENT_DIRECTION.md`, `docs/RULES.md`, `docs/RESEARCH.md` and `experiments/README.md`.
+Before proposing or implementing changes, read `README.md`, `docs/CURRENT_DIRECTION.md`, `docs/ROADMAP.md`, `docs/RULES.md`, `docs/RESEARCH.md`, `docs/ELIGIBILITY.md` and `experiments/README.md`.
 
 ## Scope and evidence
 
@@ -20,6 +20,7 @@ Before proposing or implementing changes, read `README.md`, `docs/CURRENT_DIRECT
 
 ## Boundaries
 
+- Follow the stage order in `docs/ROADMAP.md`; work that belongs to a later demo needs the maintainer's agreement before it starts.
 - Do not expand the project into a startup, mandatory streaming integration or acoustic analysis without the maintainer's explicit decision.
 - Do not host protected audio, collect platform data without authorization or disclose private material or credentials.
 - Keep the code simple and the experience enjoyable.

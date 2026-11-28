@@ -1,3 +1,5 @@
+[Home](../README.md) · [Origins](../docs/CONCEPT.md) · [Rules](../docs/RULES.md) · [Research](../docs/RESEARCH.md) · [Current direction](../docs/CURRENT_DIRECTION.md) · [Roadmap](../docs/ROADMAP.md) · [Matches](../experiments/README.md) · [Contribute](../CONTRIBUTING.md)
+
 # CCE — Documentary eligibility 0.1.0
 
 The [eligibility.py](../src/eligibility.py) module evaluates a candidate against a declared policy for period and labels. The JSON input records claims about a proposed release, with source and review status. The result includes the evidence used for each criterion, divergent values, version and decision.
