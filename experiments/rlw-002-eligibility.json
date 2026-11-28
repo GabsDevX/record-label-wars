@@ -1,0 +1,231 @@
+{
+  "experiment": "RLW-002",
+  "status": "candidate dataset; source claims transcribed from repository, not newly verified; no historical homologation",
+  "policy_note": "Explicit provisional team label lists reproduce the historical selection scope, not a corporate affiliation finding or amendment. Subsidiary/sister label eligibility unresolved.",
+  "policies": {
+    "BR": {
+      "id": "RLW-002-BR-candidate-scope-v0.1",
+      "years": [
+        1971,
+        1973
+      ],
+      "allowed_labels": [
+        "Philips",
+        "Polydor"
+      ],
+      "label_scope_complete": false
+    },
+    "US": {
+      "id": "RLW-002-US-candidate-scope-v0.1",
+      "years": [
+        1971,
+        1973
+      ],
+      "allowed_labels": [
+        "Columbia",
+        "Epic"
+      ],
+      "label_scope_complete": false
+    }
+  },
+  "candidates": [
+    {
+      "track_id": "rlw002-br-01",
+      "artist": "Evaldo Braga",
+      "track": "A Cruz Que Carrego",
+      "team": "BR",
+      "release_id": "proposed-release-o-idolo-negro-polydor-2451-005",
+      "claims": [
+        {
+          "field": "release_year",
+          "value": 1971,
+          "source": "https://immub.org/artista/evaldo-braga",
+          "reviewed": false,
+          "note": "Relato registrado em experiments/README.md; data do LP, não identidade da faixa digital."
+        },
+        {
+          "field": "release_year",
+          "value": 1972,
+          "source": "https://dicionariompb.com.br/artista/evaldo-braga/",
+          "reviewed": false,
+          "note": "Relato registrado em experiments/README.md; primeiro LP."
+        },
+        {
+          "field": "release_label",
+          "value": "Polydor",
+          "source": "https://immub.org/artista/evaldo-braga",
+          "reviewed": false,
+          "note": "Relato registrado em experiments/README.md; catálogo 2451 005."
+        }
+      ]
+    },
+    {
+      "track_id": "rlw002-br-02",
+      "artist": "Tim Maia",
+      "track": "Não Quero Dinheiro (Só Quero Amar)",
+      "team": "BR",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-br-03",
+      "artist": "Raul Seixas",
+      "track": "Ouro de Tolo",
+      "team": "BR",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-br-04",
+      "artist": "Jorge Ben Jor",
+      "track": "Taj Mahal",
+      "team": "BR",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-br-05",
+      "artist": "Elis Regina",
+      "track": "Águas de Março",
+      "team": "BR",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-br-06",
+      "artist": "Chico Buarque",
+      "track": "Construção",
+      "team": "BR",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-br-07",
+      "artist": "Caetano Veloso",
+      "track": "You Don't Know Me",
+      "team": "BR",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-br-08",
+      "artist": "Gilberto Gil",
+      "track": "Expresso 2222",
+      "team": "BR",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-br-09",
+      "artist": "Gal Costa",
+      "track": "Vapor Barato - Ao Vivo",
+      "team": "BR",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-br-10",
+      "artist": "Maria Bethânia",
+      "track": "A Tua Presença Morena",
+      "team": "BR",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-br-11",
+      "artist": "Luiz Melodia",
+      "track": "Pérola Negra",
+      "team": "BR",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-us-01",
+      "artist": "The Manhattans",
+      "track": "There's No Me Without You",
+      "team": "US",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-us-02",
+      "artist": "Sly & The Family Stone",
+      "track": "Family Affair - Single Version",
+      "team": "US",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-us-03",
+      "artist": "Bob Dylan",
+      "track": "Knockin’ on Heaven’s Door",
+      "team": "US",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-us-04",
+      "artist": "Santana",
+      "track": "Everybody’s Everything",
+      "team": "US",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-us-05",
+      "artist": "Billy Joel",
+      "track": "Piano Man",
+      "team": "US",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-us-06",
+      "artist": "Johnny Cash",
+      "track": "Man in Black",
+      "team": "US",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-us-07",
+      "artist": "Paul Simon",
+      "track": "Me and Julio Down by the Schoolyard",
+      "team": "US",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-us-08",
+      "artist": "The Edgar Winter Group",
+      "track": "Frankenstein",
+      "team": "US",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-us-09",
+      "artist": "Chicago",
+      "track": "Saturday in the Park - 2002 Remaster",
+      "team": "US",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-us-10",
+      "artist": "Earth, Wind & Fire",
+      "track": "Keep Your Head to the Sky",
+      "team": "US",
+      "release_id": null,
+      "claims": []
+    },
+    {
+      "track_id": "rlw002-us-11",
+      "artist": "Loggins & Messina",
+      "track": "Your Mama Don't Dance",
+      "team": "US",
+      "release_id": null,
+      "claims": []
+    }
+  ]
+}
