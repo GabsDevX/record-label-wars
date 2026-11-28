@@ -26,6 +26,7 @@ Python 3.10+; sem dependências externas. Na raiz:
 ```sh
 python src/matching.py
 python src/matching.py --threshold 50
+python src/matching.py --matrix outra-matriz.json
 python -m unittest discover -s tests -v
 ```
 

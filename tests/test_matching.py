@@ -22,6 +22,9 @@ class MatchingTests(unittest.TestCase):
         self.assertEqual(len({i for i, _ in pairs}), len(pairs))
         self.assertEqual(len({j for _, j in pairs}), len(pairs))
         self.assertLess(len(pairs), 11)
+        # Values documented in docs/RESEARCH.md.
+        self.assertEqual(total, 527)
+        self.assertEqual(len(pairs), 7)
 
     def test_can_leave_unmatched(self):
         self.assertEqual(match([[3]], 50), (0, ()))
@@ -30,3 +33,14 @@ class MatchingTests(unittest.TestCase):
     def test_rejects_ragged(self):
         with self.assertRaises(ValueError):
             match([[1, 2], [3]])
+
+    def test_rejects_non_numeric(self):
+        with self.assertRaises(ValueError):
+            match([['a']])
+        with self.assertRaises(ValueError):
+            match([[True]])
+
+    def test_complete_requires_square(self):
+        with self.assertRaises(ValueError):
+            match([[1, 2]])
+        self.assertEqual(match([[1, 2]], 0), (2, ((0, 1),)))

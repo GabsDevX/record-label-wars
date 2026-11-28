@@ -4,17 +4,23 @@ import json
 from pathlib import Path
 import argparse
 
+DEFAULT_MATRIX = Path(__file__).resolve().parents[1] / 'experiments' / 'rlw-002-matrix.json'
+
 
 def match(scores, threshold=None):
     """Return maximum total score and tuple of (row, column) pairs.
 
     With threshold=None, require a complete square assignment. Otherwise,
-    allow unmatched rows and exclude scores below the threshold.
+    allow unmatched rows and exclude scores below the threshold. Ties on the
+    total prefer more pairs; remaining ties are resolved deterministically,
+    so other optimal assignments with the same total may exist.
     """
     n = len(scores)
     m = len(scores[0]) if n else 0
     if any(len(row) != m for row in scores):
         raise ValueError('ragged matrix')
+    if any(isinstance(v, bool) or not isinstance(v, (int, float)) for row in scores for v in row):
+        raise ValueError('scores must be numbers')
     if threshold is None and n != m:
         raise ValueError('complete assignment requires square matrix')
     if m > 16 or n > 16:
@@ -39,9 +45,12 @@ def match(scores, threshold=None):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--threshold', type=int, default=None)
+    parser.add_argument('--threshold', type=float, default=None,
+                        help='minimum score for a pair; enables unmatched rows')
+    parser.add_argument('--matrix', type=Path, default=DEFAULT_MATRIX,
+                        help='JSON file with rows, columns and scores')
     args = parser.parse_args()
-    data = json.loads((Path(__file__).resolve().parents[1] / 'experiments/rlw-002-matrix.json').read_text())
+    data = json.loads(args.matrix.read_text(encoding='utf-8'))
     scores = data['scores']
     baseline = sum(scores[i][i] for i in range(len(scores)))
     total, pairs = match(scores, args.threshold)
@@ -50,7 +59,7 @@ def main():
     for i, j in pairs:
         print(f"{data['rows'][i]['artist']} × {data['columns'][j]['artist']}: {scores[i][j]}")
     if args.threshold is not None:
-        print(f'Unmatched rows: {len(scores)-len(pairs)}; threshold: {args.threshold}')
+        print(f'Unmatched rows: {len(scores)-len(pairs)}; threshold: {args.threshold:g}')
     print('Illustrative scores only; no historical or acoustic validation.')
 
 

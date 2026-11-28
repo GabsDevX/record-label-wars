@@ -31,7 +31,7 @@ Seleções montadas; resultado final não registrado. 22 faixas, cerca de 84min4
 - [EUA](https://open.spotify.com/playlist/1ukdrPz3411V4DVRdXadHa)
 - [Escalações e matriz experimental](rlw-002-matrix.json)
 
-Em 28/11/2026, conferência das quatro seleções na integração conversacional retornou 11 faixas reproduzíveis em cada uma para a conta consultada. A visibilidade pública fora dessa conta não foi testada. Não houve confirmação documental de cada lançamento original. A seleção e a matriz representam curadoria experimental, não homologação discográfica.
+Em 28/11/2026, conferência das quatro seleções (RLW-001 e RLW-002) na integração conversacional retornou 11 faixas reproduzíveis em cada uma para a conta consultada. A visibilidade pública fora dessa conta não foi testada. Não houve confirmação documental de cada lançamento original. A seleção e a matriz representam curadoria experimental, não homologação discográfica.
 
 ## Modelo de registro
 

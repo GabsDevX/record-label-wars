@@ -6,7 +6,7 @@ Os documentos de concepção de 28/11/2026 (Record Label Wars — Competitive Ca
 
 - Sequencial: 548/11 = 49,82.
 - Ótimo completo: 612/11 = 55,64.
-- Quatro dos onze pares completos abaixo do limiar exploratório de 50. Existem ótimos empatados; os pares retornados podem diferir dos publicados para os mesmos 612 pontos.
+- Quatro dos onze pares completos abaixo do limiar exploratório de 50. Há dois ótimos empatados com 612 pontos, ambos com quatro pares abaixo de 50; os pares retornados podem diferir dos publicados.
 - Com limiar 50 e pares opcionais: 7 pares, 527 pontos, 4 linhas sem par. Não comparar diretamente médias com denominadores diferentes.
 - Descritores brutos indisponíveis; nenhuma análise acústica ou aprendizagem de ranking executada.
 - Elegibilidade histórica e identidade das versões digitais pendentes de auditoria.
