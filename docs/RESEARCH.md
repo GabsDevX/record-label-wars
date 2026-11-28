@@ -1,6 +1,6 @@
 <img src="../assets/editorial/research.svg" alt="Research record" width="100%">
 
-[Home](../README.md) · [Origins](../docs/CONCEPT.md) · [Rules](../docs/RULES.md) · [Research](../docs/RESEARCH.md) · [Current direction](../docs/CURRENT_DIRECTION.md) · [Matches](../experiments/README.md) · [Contribute](../CONTRIBUTING.md)
+[Home](../README.md) · [Origins](../docs/CONCEPT.md) · [Rules](../docs/RULES.md) · [Research](../docs/RESEARCH.md) · [Current direction](../docs/CURRENT_DIRECTION.md) · [Roadmap](../docs/ROADMAP.md) · [Matches](../experiments/README.md) · [Contribute](../CONTRIBUTING.md)
 
 # Research record
 
@@ -57,7 +57,7 @@ Practical equivalence requires the 90% confidence interval to lie entirely withi
 
 The [current direction](CURRENT_DIRECTION.md) separates validation into two distinct studies. Neither has been conducted or preregistered.
 
-The **engineering study**, which takes priority, compares CCE-based curation with a general-purpose assistant (for example, ChatGPT with Spotify access), under identical tasks, criteria, lawful access to sources and time conditions. Metrics include source-supported claims, accuracy against an audited reference, eligibility violations, intersession consistency, required human corrections, time and utility. Assessment must be independent, and the availability of a track on streaming must not be treated as proof of historical accuracy. The first test uses the small RLW-002 dataset.
+The **engineering study**, which takes priority, compares CCE-based curation with a general-purpose assistant (for example, ChatGPT with Spotify access), under identical tasks, criteria, lawful access to sources and time conditions. Metrics include source-supported claims, accuracy against an audited reference, eligibility violations, intersession consistency, required human corrections, time and utility. Assessment must be independent, and the availability of a track on streaming must not be treated as proof of historical accuracy. The first test uses the small RLW-002 dataset and is scheduled in the [roadmap](ROADMAP.md) as Study E1, immediately after Demo 04. Its outcome decides whether the project proceeds to a listening interface or revises the engine first.
 
 The subsequent **experience study** preserves the historical A/B/C design described above. An expanded four-arm version was also discussed: conventional Spotify, ChatGPT with Spotify, CCE, and CCE with competition. These arm labels do not correspond to those of the original design. In this version, the contrast between CCE and the assistant measures the system's additional value, and the contrast between CCE and CCE with competition measures the competitive package. Before execution, arms and interventions must be defined explicitly and comparably.
 
