@@ -25,6 +25,17 @@ External services sit below the engine and are subject to their own terms of use
 
 ## Stages
 
+| Stage | Name | Focus | State |
+|---|---|---|---|
+| — | Founding experiments | RLW-001 and RLW-002, first rules, matching algorithm | Carried out |
+| Demo 01 | Eligibility Engine | Documentary eligibility | Implemented |
+| Demo 02 | Catalog Identity & Evidence | Identity and reusable knowledge | Next priority |
+| Demo 03 | Association Engine | Calibrated descriptors, similarity and associative discovery | Planned |
+| Demo 04 | Curatorial Engine | Integration and session generation | Planned |
+| Study E1 | Engineering Benchmark | Comparative assessment and continuation decision | Validation |
+| Demo 05 | Listening Experience | Experimental listening interface | Conditional on E1 |
+| Study E2 | Listening Validation | Assessment with real listeners | Validation |
+
 ### 1. Founding experiments
 
 **State:** carried out as initial curatorial sessions.
@@ -35,7 +46,7 @@ Sun × Chess (RLW-001) and Philips/Polydor × Columbia/Epic (RLW-002) produced t
 
 **State:** implemented and merged into `main` (PR #10).
 
-[`src/eligibility.py`](../src/eligibility.py) assesses each candidate against a declared period and label policy, using sourced claims about release year, label, original-release status and recording correspondence. Every criterion returns PASS, FAIL, CONFLICT, MISSING or UNRESOLVED, and the overall verdict stays PENDING unless all evidence has been reviewed by a person. Only the Evaldo Braga case carries evidence so far. Subsidiary and sister-label admission (Amendment 001) is not yet modeled. See [documentary eligibility](ELIGIBILITY.md).
+[`src/eligibility.py`](../src/eligibility.py) assesses each candidate against a declared period and label policy, using sourced claims about release year, label, original-release status and recording correspondence. Every criterion returns PASS, FAIL, CONFLICT, MISSING or UNRESOLVED. A candidate is ELIGIBLE only when every criterion passes with evidence reviewed by a person; a single FAIL on a criterion whose evidence has been reviewed makes it INELIGIBLE, even if other criteria are still pending. All other cases remain PENDING. Only the Evaldo Braga case carries evidence so far. Subsidiary and sister-label admission (Amendment 001) is not yet modeled. See [documentary eligibility](ELIGIBILITY.md).
 
 ### 3. Demo 02 — Catalog Identity & Evidence
 
@@ -50,10 +61,17 @@ Establish the identity of the 22 pilot recordings: the work, the sound recording
 
 **State:** planned.
 
-Implement descriptors, typed musical relationships, configurable weights and reproducible score generation. Descriptors are assigned and documented by people, each with its provenance; the engine does not perform acoustic analysis, consistent with the current direction.
+Implement calibrated descriptors, typed musical relationships, configurable weights and reproducible score generation. Descriptors are assigned and documented by people, each with its provenance; the engine does not perform acoustic analysis, consistent with the current direction.
 
-- **Deliverable:** a new 11 × 11 matrix computed by the software from stored descriptors and weights, published as a new version alongside the historical matrix, which remains unchanged.
-- **Done when:** the new matrix can be regenerated from the repository alone, and its differences from the historical matrix are reported and explained.
+Reproducing a matrix mathematically says nothing about the quality of its inputs, so subjective descriptors are calibrated before they feed any score:
+
+- a **controlled vocabulary** for each descriptor, with definitions, so that "vocal intensity" or "romantic ballad" mean the same thing to every contributor;
+- **reference recordings** that anchor each point of a scale, chosen and documented in advance;
+- **interpretive scales** with stated levels and examples, rather than free numeric judgments;
+- **inter-rater agreement**: at least two contributors describe the same recordings independently, agreement is measured per descriptor (for example with Krippendorff's alpha), and descriptors with low agreement are revised or excluded before scoring.
+
+- **Deliverable:** the descriptor vocabulary, scales and reference recordings; independent annotations of the pilot with agreement figures; and a new 11 × 11 matrix computed by the software from the calibrated descriptors and declared weights, published as a new version alongside the historical matrix, which remains unchanged.
+- **Done when:** the new matrix can be regenerated from the repository alone, agreement is reported for every descriptor it uses, and its differences from the historical matrix are reported and explained.
 - **Discovery case:** the pilot crosses two fixed lineups, so on its own it demonstrates RLW rather than AD. Demo 03 therefore also includes one small AD case: a single anchor recording outside the pilot, a small documented candidate pool, and ranked candidates with scores and reasons.
 
 ### 5. Demo 04 — Curatorial Engine
@@ -65,26 +83,32 @@ Connect identification, eligibility, association, selection and matching into on
 - **Deliverable:** a command that takes user-defined criteria (scope, weights, threshold) and produces a curatorial session: eligible candidates, pairs or sequence, scores, justifications and sources.
 - **Done when:** the RLW-002 pilot can be regenerated end to end from declared criteria, with every decision traceable to evidence or to a stated parameter.
 
-### 6. Benchmark checkpoint
+### 6. Study E1 — Engineering Benchmark
 
-**State:** planned, immediately after Demo 04.
+**State:** validation, immediately after Demo 04.
 
 Run the [engineering study](RESEARCH.md#validation-proposed-in-direction-v03) at small scale before building an interface: CCE against a well-instructed general-purpose assistant on the same 22 recordings, tasks and criteria. This checks early whether verifiability and persistent rules make a measurable difference, instead of discovering it after five demos.
 
+E1 is a decision point, not a formality. Its metrics and decision criteria are written down before it runs, and its outcome determines the next step:
+
+- **Proceed** to Demo 05 if CCE shows a clear advantage in source-supported claims, eligibility violations or consistency, without unacceptable cost in human corrections or time.
+- **Revise the engine** if the advantage is absent or limited to some functions: the weak stages are reworked and E1 is repeated before any interface is built.
+- **Reconsider the approach** if the general-purpose assistant performs as well on every criterion; the result is recorded, and the direction is reviewed with the maintainer.
+
 ### 7. Demo 05 — Listening Experience
 
-**State:** planned.
+**State:** conditional on the outcome of Study E1.
 
 A working interface for comparative listening, individual assessment and sharing of sessions, reachable by URL and independent of any conversational assistant.
 
 - **Deliverable:** a web application that presents a curatorial session and records a listener's assessments.
 - **Boundaries:** playback through links or official players of licensed services; no hosted audio; no collection of listener data without clear information and consent; GitHub remains the place for contribution and discussion.
 
-### 8. Experimental validation
+### 8. Study E2 — Listening Validation
 
-**State:** planned.
+**State:** validation, after Demo 05.
 
-Compare CCE with conventional curation and with general-purpose assistants, and test its usefulness with real listeners, following the protocols in the [research record](RESEARCH.md). No hypothesis of efficacy is assumed before this stage.
+Test the usefulness of CCE-generated sessions with real listeners, comparing them with conventional curation and with general-purpose assistants, following the protocols in the [research record](RESEARCH.md). No hypothesis of efficacy is assumed before this stage.
 
 ## A future operation
 

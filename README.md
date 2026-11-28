@@ -80,7 +80,7 @@ python src/matching.py --matrix another-matrix.json
 
 ## Roadmap and ongoing research
 
-Development follows the [Vol. I roadmap](docs/ROADMAP.md), which works over the 22 RLW-002 recordings as a pilot. The eligibility engine (Demo 01) is implemented; the next stage is catalog identity and evidence (Demo 02), followed by the association engine, the end-to-end curatorial flow, a small benchmark against a general-purpose assistant, and a listening interface. Two questions guide this work. First, whether curation supported by sources and persistent rules offers something a well-instructed conversational assistant does not. Second, whether listening in pairs, with or without a competitive framework, actually changes the discovery experience.
+Development follows the [Vol. I roadmap](docs/ROADMAP.md), which works over the 22 RLW-002 recordings as a pilot. The eligibility engine (Demo 01) is implemented; the next stage is catalog identity and evidence (Demo 02), followed by the association engine with calibrated descriptors, the end-to-end curatorial flow, an engineering benchmark that decides whether to proceed, and, depending on its outcome, a listening interface. Two questions guide this work. First, whether curation supported by sources and persistent rules offers something a well-instructed conversational assistant does not. Second, whether listening in pairs, with or without a competitive framework, actually changes the discovery experience.
 
 | Document | Contents |
 |---|---|
