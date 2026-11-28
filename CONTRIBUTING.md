@@ -4,6 +4,11 @@ Não é preciso ser músico, historiador ou programador para participar. Uma des
 
 ## Escolha sua próxima faixa
 
+<table>
+  <tr><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=RLW%3A%20"><img src="assets/editorial/contribute-battle.svg" alt="BATALHAS — Escale artistas e épocas. Abrir issue." width="100%"></a></td><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=AD%3A%20"><img src="assets/editorial/contribute-discovery.svg" alt="DESCOBERTAS — Compartilhe conexões musicais. Abrir issue." width="100%"></a></td></tr>
+  <tr><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=Documenta%C3%A7%C3%A3o%3A%20"><img src="assets/editorial/contribute-history.svg" alt="HISTÓRIA — Investigue registros e fontes. Abrir issue." width="100%"></a></td><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=CCE%3A%20"><img src="assets/editorial/contribute-algorithm.svg" alt="ALGORITMOS — Experimente novos métodos. Abrir issue." width="100%"></a></td></tr>
+</table>
+
 | | O que você pode trazer |
 |---|---|
 | **01 · Batalhas** | Escale artistas, escolha uma época ou proponha um confronto. [Propor batalha](https://github.com/GabsDevX/record-label-wars/issues/new?title=RLW%3A%20) |

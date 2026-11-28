@@ -1,6 +1,14 @@
+<img src="../assets/editorial/rules.svg" alt="As regras do jogo — regulamento experimental v0.1" width="100%">
+
+[Início](../README.md) · [Origem](../docs/CONCEPT.md) · [Regulamento](../docs/RULES.md) · [Pesquisa](../docs/RESEARCH.md) · [Direção vigente](../docs/CURRENT_DIRECTION.md) · [Partidas](../experiments/README.md) · [Contribuir](../CONTRIBUTING.md)
+
 # Regulamento experimental — v0.1
 
 Reconstrução das decisões das primeiras partidas, não padrão definitivo.
+
+<img src="../assets/editorial/rules-flow.svg" alt="Recorte, convocação, homologação, escuta e registro." width="100%">
+
+## Regras da partida
 
 1. Definir modalidade, período e universo elegível antes da convocação.
 2. Na modalidade gravadoras, selecionar até 11 artistas distintos por lado, uma gravação por artista. Não preencher lacunas com gravações inelegíveis.

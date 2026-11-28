@@ -1,3 +1,7 @@
+<img src="../assets/editorial/direction.svg" alt="O norte do laboratório — direção vigente v0.3" width="100%">
+
+[Início](../README.md) · [Origem](../docs/CONCEPT.md) · [Regulamento](../docs/RULES.md) · [Pesquisa](../docs/RESEARCH.md) · [Direção vigente](../docs/CURRENT_DIRECTION.md) · [Partidas](../experiments/README.md) · [Contribuir](../CONTRIBUTING.md)
+
 # Direção vigente — v0.3 (28/11/2026)
 
 Registro de consolidação da concepção posterior aos PDFs CCE v0.1 e AD/CCE v0.2. Não é alegação de produto validado. Este documento organiza decisões discutidas com o mantenedor; alterações de escopo dependem de sua aprovação. Os PDFs continuam sendo registros históricos, não requisitos imutáveis.
@@ -15,6 +19,8 @@ O mantenedor aprovou a preservação de **Record Label Wars** como nome do repos
 Se uma API ou biblioteca autônoma do CCE vier a ser desenvolvida, poderá assumir identidade própria sem renomear o laboratório nem reescrever sua história. A decisão não altera o regulamento v0.1, os IDs RLW, playlists, matrizes, resultados ou licenças, nem estabelece um plano comercial.
 
 ## Três conceitos, sem confundir funções
+
+<img src="../assets/editorial/identity-map.svg" alt="CCE núcleo em desenvolvimento; AD descoberta e RLW experiência competitiva." width="100%">
 
 - AD (Associative Discovery): descoberta e redescoberta orientadas por relações explícitas entre músicas, artistas ou contextos. A modalidade experimental original exige âncora familiar e destino desconhecido; redescoberta de repertório esquecido é uma extensão proposta, não parte do teste original.
 - CCE (Competitive Catalog Engine): motor independente para elegibilidade, associação, seleção, agrupamento e emparelhamento sob restrições. Compatibilidade não significa superioridade artística.
