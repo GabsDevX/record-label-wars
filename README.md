@@ -1,120 +1,96 @@
-<div align="center">
-  <picture>
-    <source media="(max-width: 600px)" srcset="assets/rlw-hero-mobile.svg" />
-    <img src="assets/rlw-hero.svg" alt="Record Label Wars — laboratório aberto de descoberta musical. Escute, compare, descubra." width="100%" />
-  </picture>
-  <p><a href="#experiências"><b>Experiências</b></a> · <a href="#participar"><b>Participar</b></a> · <a href="#motor"><b>Motor CCE</b></a> · <a href="#evidência"><b>Evidência</b></a> · <a href="#documentação"><b>Documentação</b></a></p>
-  <p><b>Open source · Python 3.10+ · MIT · Pesquisa experimental</b></p>
-</div>
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/editorial/cover-mobile.svg">
+  <img src="assets/editorial/cover.svg" alt="Record Label Wars — Music. History. Algorithms. O prazer de descobrir o próximo disco." width="100%">
+</picture>
 
-Um laboratório independente de descoberta musical, escuta comparativa e curadoria histórica. Nasceu de uma conversa sobre aviação que levou a Elvis Presley, Roy Hamilton, Evaldo Braga e a um campeonato imaginário entre gravadoras.
+<p align="center"><code>Python 3.10+</code> &nbsp; <code>MIT</code> &nbsp; <code>Open music research</code></p>
 
-> Uma pessoa pode conceber uma experiência. Outra pode vivenciá-la, interpretá-la e criar a sua própria descoberta.
+**E se as gravadoras tivessem que escalar seus melhores artistas para uma partida?**
 
-Não é necessário programar, conhecer teoria musical ou criar uma batalha para participar.
+Record Label Wars é um laboratório open source sobre descoberta musical, curadoria histórica e algoritmos. Tudo começou com uma investigação sobre aviação, passou por Elvis Presley e Roy Hamilton e acabou numa comparação com Evaldo Braga. Daí vieram as seleções, as regras, as primeiras partidas e um problema de otimização.
 
-## Experiências
+Aqui você pode simplesmente ouvir uma experiência criada por outra pessoa, propor a sua ou investigar o código que organiza os confrontos.
 
-### RLW-001 · Sun × Chess (1954–1959)
+## Na vitrola
 
-Duas seleções de 11 artistas. A escuta original foi encerrada com notas individuais de 4,8 e 4,5; elas não representam votação coletiva.
+<img src="assets/editorial/rlw-001.svg" alt="RLW-001: Sun Records versus Chess Records, 1954–1959, 22 faixas; notas individuais 4,8 e 4,5." width="100%">
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://open.spotify.com/playlist/1I91FvwNp7GT2vRvBDQJe7"><img src="assets/sun.svg" alt="Sun Records — 11 faixas, nota individual 4,8/5" width="100%" /></a><br /><a href="https://open.spotify.com/playlist/1I91FvwNp7GT2vRvBDQJe7">Ouvir Sun Records</a></td>
-    <td width="50%"><a href="https://open.spotify.com/playlist/7skDXFwPbz3AzZkC1pFrvO"><img src="assets/chess.svg" alt="Chess Records — 11 faixas, nota individual 4,5/5" width="100%" /></a><br /><a href="https://open.spotify.com/playlist/7skDXFwPbz3AzZkC1pFrvO">Ouvir Chess Records</a></td>
-  </tr>
-</table>
+[▶ Sun Records](https://open.spotify.com/playlist/1I91FvwNp7GT2vRvBDQJe7) &nbsp; · &nbsp; [▶ Chess Records](https://open.spotify.com/playlist/7skDXFwPbz3AzZkC1pFrvO) &nbsp; · &nbsp; [Registro da partida](experiments/README.md#rlw-001--sun--chess-19541959)
 
-### RLW-002 · Brasil × Estados Unidos (1971–1973)
+A energia do rock and roll de Memphis diante do blues e do R&B de Chicago. Onze artistas por lado. Na escuta original, Sun recebeu 4,8 e Chess 4,5. É a avaliação de um ouvinte, não um placar coletivo. E a sua?
 
-Philips/Polydor × Columbia/Epic. Duas seleções de 11 faixas, com resultado final ainda não registrado e elegibilidade histórica pendente de auditoria.
+<img src="assets/editorial/rlw-002.svg" alt="RLW-002: Brasil versus Estados Unidos, 1971–1973; Philips/Polydor versus Columbia/Epic; 22 faixas." width="100%">
 
-<table>
-  <tr>
-    <td width="50%"><a href="https://open.spotify.com/playlist/60jvqMWapfyrHSNcI1fffV"><img src="assets/brasil.svg" alt="Brasil — Philips/Polydor, 11 faixas" width="100%" /></a><br /><a href="https://open.spotify.com/playlist/60jvqMWapfyrHSNcI1fffV">Ouvir Brasil</a></td>
-    <td width="50%"><a href="https://open.spotify.com/playlist/1ukdrPz3411V4DVRdXadHa"><img src="assets/eua.svg" alt="Estados Unidos — Columbia/Epic, 11 faixas" width="100%" /></a><br /><a href="https://open.spotify.com/playlist/1ukdrPz3411V4DVRdXadHa">Ouvir Estados Unidos</a></td>
-  </tr>
-</table>
+[▶ Brasil](https://open.spotify.com/playlist/60jvqMWapfyrHSNcI1fffV) &nbsp; · &nbsp; [▶ Estados Unidos](https://open.spotify.com/playlist/1ukdrPz3411V4DVRdXadHa) &nbsp; · &nbsp; [▶ Ouvir intercalado](https://open.spotify.com/playlist/6mijWmPLUiOatLceRoyw2V)
 
-<a href="https://open.spotify.com/playlist/6mijWmPLUiOatLceRoyw2V"><img src="assets/interleaved.svg" alt="Brasil × EUA — playlist intercalada original, 22 faixas, cerca de 84 minutos" width="100%" /></a>
+Evaldo Braga, Tim Maia, Raul Seixas, Gilberto Gil e outros diante de um repertório norte-americano da mesma época. A sequência intercalada original tem 22 faixas e cerca de 84 minutos. Resultado final em aberto; o pareamento dessa playlist é sequencial, não otimizado.
 
-[Ouvir a sequência intercalada](https://open.spotify.com/playlist/6mijWmPLUiOatLceRoyw2V) · [Consultar escalações e histórico](experiments/README.md)
+[Escalações, critérios e histórico](experiments/README.md) · [Propor uma experiência](https://github.com/GabsDevX/record-label-wars/issues/new)
 
-A sequência intercalada foi conferida na experiência original; não resulta do algoritmo de otimização. Os links direcionam ao Spotify, serviço externo de reprodução. Disponibilidade e visibilidade para terceiros podem variar.
+## Por trás da seleção
 
-## Participar
+O projeto explora duas experiências e um núcleo tecnológico:
 
-<img src="assets/participate.svg" alt="Três formas de participar: ouvir, interpretar e cocriar" width="100%" />
+- **AD — Associative Discovery:** descobrir e redescobrir gravações por relações artísticas, históricas ou culturais explícitas.
+- **RLW — Record Label Wars:** organizar confrontos curatoriais, com recortes, escalações, regras e interpretação humana. *Wars* é rivalidade musical, e a competição é opcional.
+- **CCE — Competitive Catalog Engine:** núcleo em desenvolvimento para elegibilidade, associação e otimização. Uma eventual API poderá ter identidade independente; por enquanto, estamos experimentando.
 
-- **Ouvir:** escolha uma seleção, dê o play e faça sua própria avaliação.
-- **Interpretar:** conte o que descobriu, quais relações percebeu ou o que mudaria.
-- **Cocriar:** proponha uma nova batalha, um recorte histórico ou um método de curadoria.
+O desafio é transformar a intenção de quem escuta em critérios explícitos, sem confundir afinidade musical com superioridade artística. Gravadora, período, versão do fonograma e evidência documental podem definir elegibilidade; descritores e pesos podem orientar a associação.
 
-[Propor uma experiência ou registrar uma impressão](https://github.com/GabsDevX/record-label-wars/issues/new) · [Como contribuir](CONTRIBUTING.md)
+## O primeiro experimento
 
-O repositório é o ambiente comunitário inicial. Não há cadastro, votação persistente ou plataforma social própria implementada.
+<img src="assets/editorial/experiment.svg" alt="Matriz 11 × 11: sequencial 548; ótimo completo 612; com limiar 50, 527 pontos em sete pares." width="100%">
 
-## Motor
+Para o RLW-002, uma matriz de 121 escores curatoriais alimenta uma atribuição bipartida de máximo peso. O protótipo utiliza programação dinâmica exata. Também permite deixar gravações sem par, em vez de forçar confrontos abaixo do limiar.
 
-<img src="assets/engine.svg" alt="AD: descoberta associativa. RLW: escuta comparativa. CCE: motor de curadoria." width="100%" />
+| Distribuição | Pontos | Pares |
+|---|---:|---:|
+| Sequencial | 548 | 11 |
+| Ótimo completo | 612 | 11 |
+| Limiar 50, pares opcionais | 527 | 7 |
 
-**AD — Associative Discovery:** descoberta por relações explícitas entre gravações, com familiaridade avaliada pelo ouvinte.
+O cálculo é reproduzível. Os descritores manuais originais não estão disponíveis, portanto a geração dos escores não é reproduzível. A matriz é ilustrativa; não houve análise acústica, modelo treinado ou validação com ouvintes. A elegibilidade histórica das gravações continua em auditoria.
 
-**RLW — Record Label Wars:** experiências curatoriais entre gravadoras, países ou épocas. A competição é opcional.
+[Metodologia e resultados](docs/RESEARCH.md) · [Matriz JSON](experiments/rlw-002-matrix.json) · [Código](src/matching.py)
 
-**CCE — Competitive Catalog Engine:** pesquisa de elegibilidade, associação, agrupamento e otimização de pares. O protótipo atual resolve a atribuição a partir de escores fornecidos; não analisa áudio nem seleciona automaticamente um catálogo.
+## Quick start
 
-[Direção vigente](docs/CURRENT_DIRECTION.md) · [Regulamento](docs/RULES.md) · [Código](src/matching.py)
+Clone o repositório e execute com Python 3.10+; nenhuma dependência externa.
 
-## Evidência
-
-<a href="docs/RESEARCH.md"><img src="assets/evidence.svg" alt="RLW-002: 121 escores ilustrativos, 548 pontos sequenciais, 612 no ótimo completo; com limiar 50, 7 pares e 527 pontos." width="100%" /></a>
-
-| Experimento RLW-002 | Resultado reproduzido |
-|---|---:|
-| Atribuição sequencial | 548 / 1.100 |
-| Ótimo completo | 612 / 1.100 |
-| Limiar 50, pares opcionais | 527 pontos · 7 pares |
-| Escores de entrada | 121 valores curatoriais |
-
-O cálculo de atribuição é reproduzível; a geração dos escores não é, pois os descritores brutos não estão disponíveis. Não há análise acústica, modelo treinado, homologação discográfica ou validação com usuários.
-
-### Reproduzir localmente
-
-Python 3.10+; sem dependências externas. Na raiz:
-
-```sh
+```bash
+git clone https://github.com/GabsDevX/record-label-wars.git
+cd record-label-wars
 python src/matching.py
 python src/matching.py --threshold 50
-python src/matching.py --matrix outra-matriz.json
 python -m unittest discover -s tests -v
 ```
 
-[Matriz experimental](experiments/rlw-002-matrix.json) · [Testes](tests/test_matching.py) · [Metodologia e limitações](docs/RESEARCH.md)
+Para testar outra matriz no mesmo formato:
 
-## Estado do laboratório
+```bash
+python src/matching.py --matrix outra-matriz.json
+```
 
-<img src="assets/roadmap.svg" alt="Registro e atribuição implementados; auditoria histórica pendente; validação com usuários e API são futuras possibilidades." width="100%" />
+## Pesquisa aberta
 
-O próximo passo é documentar relações e decisões de elegibilidade do conjunto piloto. Uma API própria, análise acústica autorizada e experiências comunitárias ampliadas permanecem possibilidades, não entregas ou compromissos comerciais.
+O próximo passo é documentar relações e elegibilidade dos fonogramas do piloto. Queremos investigar se uma curadoria com fontes e regras persistentes agrega valor frente a um assistente conversacional, e se ouvir em pares ou em formato competitivo muda a experiência de descoberta.
 
-## Documentação
-
-| Documento | Conteúdo |
+| Para explorar | Arquivo |
 |---|---|
-| [Direção vigente v0.3](docs/CURRENT_DIRECTION.md) | Escopo e prioridades atuais |
-| [Origem e princípios](docs/CONCEPT.md) | Da curiosidade à descoberta musical |
-| [Regulamento experimental](docs/RULES.md) | Inscrição, elegibilidade e arbitragem |
-| [Pesquisa e validação](docs/RESEARCH.md) | Evidências, protocolo e limites |
-| [Experimentos](experiments/README.md) | Histórico das partidas |
-| [Contribuições](CONTRIBUTING.md) | Participação aberta |
-| [AGENTS.md](AGENTS.md) | Colaboração e revisão entre agentes |
+| Origem e direção atual | [CONCEPT](docs/CONCEPT.md) · [CURRENT_DIRECTION](docs/CURRENT_DIRECTION.md) |
+| Regras das partidas | [RULES](docs/RULES.md) |
+| Métodos, evidências e validação | [RESEARCH](docs/RESEARCH.md) |
+| Registro de escuta | [Experimentos](experiments/README.md) |
+| Colaboração entre agentes | [AGENTS](AGENTS.md) |
 
-## Independência e licença
+## Contribua com a próxima faixa
 
-Protótipo recreativo e de pesquisa, sem parceria ou endosso de plataformas, monetização planejada ou promessa de desenvolvimento contínuo. Não é um serviço de streaming. Não hospedamos áudio, não extraímos conteúdo e não dependemos de API de streaming. Os serviços de reprodução são externos; integrações futuras dependem de autorização aplicável. Código original sob [MIT](LICENSE); direitos de terceiros não são concedidos por essa licença.
+Um ouvinte pode registrar uma descoberta. Um colecionador pode corrigir uma referência discográfica. Um músico pode propor descritores. Um desenvolvedor pode experimentar outro método de emparelhamento.
 
-A identidade visual é própria. Os SVGs são locais, estáticos e não contêm arte de capas, marcas de gravadoras ou logotipos de plataformas. Indicadores são registros dos experimentos, não telemetria em tempo real.
+[Abra uma issue](https://github.com/GabsDevX/record-label-wars/issues/new) ou consulte [CONTRIBUTING.md](CONTRIBUTING.md). O GitHub é nosso ambiente de colaboração inicial; não há votação coletiva persistente nem aplicativo de escuta próprio.
 
-<div align="center"><sub>Record Label Wars · Open listening lab · Curadoria humana, engenharia aberta · <a href="https://github.com/GabsDevX">GabsDevX</a></sub></div>
+---
+
+Código original sob [MIT](LICENSE). Projeto independente, sem afiliação ou plano comercial vigente. As músicas são ouvidas em serviços externos licenciados; os links atuais apontam ao Spotify. Não hospedamos áudio nem usamos API de streaming neste protótipo. A disponibilidade pública das playlists não foi confirmada para terceiros. Os direitos de terceiros não são abrangidos pela licença.
+
+<sub>GabsDevX / Record Label Wars · A diversão vem primeiro.</sub>
