@@ -1,6 +1,12 @@
+<img src="../assets/editorial/research.svg" alt="Da escuta à evidência — registro de pesquisa" width="100%">
+
+[Início](../README.md) · [Origem](../docs/CONCEPT.md) · [Regulamento](../docs/RULES.md) · [Pesquisa](../docs/RESEARCH.md) · [Direção vigente](../docs/CURRENT_DIRECTION.md) · [Partidas](../experiments/README.md) · [Contribuir](../CONTRIBUTING.md)
+
 # Registro de pesquisa
 
 ## Evidência e limites
+
+<img src="../assets/editorial/experiment.svg" alt="Atribuição sequencial 548, ótimo 612, limiar 50: 527 pontos em 7 pares." width="100%">
 
 Os documentos de concepção de 28/11/2026 (Record Label Wars — Competitive Catalog Engine v0.1, pp. 6–16; AD/CCE — Relatório de Implementação e Validação v0.2, pp. 1–3) descrevem duas seleções de 11 faixas, uma playlist intercalada verificada na ocasião e uma matriz curatorial de 121 valores. PDFs e imagens pessoais não são incluídos nesta distribuição pública inicial.
 
@@ -25,6 +31,8 @@ Piloto exploratório pequeno não é confirmação de eficácia. Não coletar da
 A programação dinâmica exata serve a matrizes pequenas. Análise acústica exige áudio autorizado. A hipótese central é melhorar a experiência de descoberta, não apenas o escore matemático.
 
 ## Protocolo histórico AD/CCE v0.2 (p. 3)
+
+<img src="../assets/editorial/validation-design.svg" alt="Protocolo A/B/C proposto: ordem convencional, pares explícitos e mesmos pares com competição." width="100%">
 
 A: mesmas faixas em ordem convencional, sem pares explícitos. B: pares compatíveis com vínculo explícito e familiaridade aferida previamente. C: mesmos pares, ordem e interface de B, com equipes e votação. B−A mede o pacote comparativo; C−B mede o pacote competitivo, não componentes isolados. H1: B supera A em descobertas salvas; H2: B supera A em conclusão; H3: C supera B em conclusão.
 

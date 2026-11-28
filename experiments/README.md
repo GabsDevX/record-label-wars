@@ -1,6 +1,12 @@
+<img src="../assets/editorial/archive.svg" alt="O que já ouvimos — registro das partidas" width="100%">
+
+[Início](../README.md) · [Origem](../docs/CONCEPT.md) · [Regulamento](../docs/RULES.md) · [Pesquisa](../docs/RESEARCH.md) · [Direção vigente](../docs/CURRENT_DIRECTION.md) · [Partidas](../experiments/README.md) · [Contribuir](../CONTRIBUTING.md)
+
 # Registro de batalhas
 
 ## RLW-001 — Sun × Chess, 1954–1959
+
+<img src="../assets/editorial/rlw-001.svg" alt="Sun Records × Chess Records, 1954–1959." width="100%">
 
 Encerrada na avaliação individual: Sun 4,8/5; Chess 4,5/5. Não representa julgamento coletivo.
 
@@ -24,6 +30,8 @@ Encerrada na avaliação individual: Sun 4,8/5; Chess 4,5/5. Não representa jul
 Impressões: Sun mais jovem e enérgica; Chess mais madura e instrumentalmente sofisticada. Auditoria de edição e filiação pendente.
 
 ## RLW-002 — Philips/Polydor × Columbia/Epic, 1971–1973
+
+<img src="../assets/editorial/rlw-002.svg" alt="Philips / Polydor × Columbia / Epic, 1971–1973." width="100%">
 
 Seleções montadas; resultado final não registrado. 22 faixas, cerca de 84min41s no experimento inicial.
 
