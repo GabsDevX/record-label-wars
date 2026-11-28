@@ -8,6 +8,12 @@ Record Label Wars é um laboratório aberto e recreativo, independente de outros
 
 A experiência nasce da curiosidade, da escuta e da participação, não de uma exigência acadêmica. A competição é opcional. O valor a investigar é a autonomia para explorar relações musicais significativas e compartilhar experiências em comunidade. A analogia com Football Manager não obriga a construir um jogo completo.
 
+## Identidade e nomenclatura — decisão de 28/11/2026
+
+O mantenedor aprovou a preservação de **Record Label Wars** como nome do repositório, do laboratório e da modalidade competitiva. O termo *Wars* expressa rivalidade artística em sentido figurado. **CCE (Competitive Catalog Engine)** designa o núcleo tecnológico em desenvolvimento; **AD (Associative Discovery)** designa a modalidade de descoberta musical. AD e RLW são experiências distintas e complementares, que podem futuramente recorrer ao mesmo núcleo. Essa organização é conceitual e não implica que todos os módulos já estejam implementados.
+
+Se uma API ou biblioteca autônoma do CCE vier a ser desenvolvida, poderá assumir identidade própria sem renomear o laboratório nem reescrever sua história. A decisão não altera o regulamento v0.1, os IDs RLW, playlists, matrizes, resultados ou licenças, nem estabelece um plano comercial.
+
 ## Três conceitos, sem confundir funções
 
 - AD (Associative Discovery): descoberta e redescoberta orientadas por relações explícitas entre músicas, artistas ou contextos. A modalidade experimental original exige âncora familiar e destino desconhecido; redescoberta de repertório esquecido é uma extensão proposta, não parte do teste original.
