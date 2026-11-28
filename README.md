@@ -3,7 +3,7 @@
     <source media="(max-width: 600px)" srcset="assets/rlw-hero-mobile.svg" />
     <img src="assets/rlw-hero.svg" alt="Record Label Wars — laboratório aberto de descoberta musical. Escute, compare, descubra." width="100%" />
   </picture>
-  <p><a href="#experiencias"><b>Experiências</b></a> · <a href="#participar"><b>Participar</b></a> · <a href="#motor"><b>Motor CCE</b></a> · <a href="#evidencia"><b>Evidência</b></a> · <a href="#documentacao"><b>Documentação</b></a></p>
+  <p><a href="#experiências"><b>Experiências</b></a> · <a href="#participar"><b>Participar</b></a> · <a href="#motor"><b>Motor CCE</b></a> · <a href="#evidência"><b>Evidência</b></a> · <a href="#documentação"><b>Documentação</b></a></p>
   <p><b>Open source · Python 3.10+ · MIT · Pesquisa experimental</b></p>
 </div>
 
