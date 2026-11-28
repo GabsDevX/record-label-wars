@@ -36,7 +36,6 @@ A matriz experimental de 121 escores reproduz 612 pontos contra 548 na ordem seq
 
 - [Direção vigente v0.3 — leia primeiro](docs/CURRENT_DIRECTION.md)
 - [Orientação de colaboração para agentes](AGENTS.md)
-
 - [Origem e princípios](docs/CONCEPT.md)
 - [Regulamento experimental](docs/RULES.md)
 - [Evidência, limites e validação](docs/RESEARCH.md)

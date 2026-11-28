@@ -4,7 +4,7 @@ Registro de consolidação da concepção posterior aos PDFs CCE v0.1 e AD/CCE v
 
 ## Identidade e limites
 
-Record Label Wars é um laboratório aberto e recreativo, independente do PoWV. O mantenedor não pretende assumir outra startup ou comprometer seu foco principal. Não há plano de monetização vigente, afiliação, parceria, integração comercial autorizada ou obrigação de calendário. A licença MIT do código não transfere direitos de terceiros e permite reutilização comercial por terceiros.
+Record Label Wars é um laboratório aberto e recreativo, independente de outros projetos do mantenedor. O mantenedor não pretende assumir outra startup ou comprometer seu foco principal. Não há plano de monetização vigente, afiliação, parceria, integração comercial autorizada ou obrigação de calendário. A licença MIT do código não transfere direitos de terceiros e permite reutilização comercial por terceiros.
 
 A experiência nasce da curiosidade, da escuta e da participação, não de uma exigência acadêmica. A competição é opcional. O valor a investigar é a autonomia para explorar relações musicais significativas e compartilhar experiências em comunidade. A analogia com Football Manager não obriga a construir um jogo completo.
 
@@ -26,7 +26,9 @@ A experiência nasce da curiosidade, da escuta e da participação, não de uma 
 
 ## Estado atual
 
-Implementado: registros de duas batalhas, matriz curatorial de 121 valores, atribuição exata de pequena escala e testes. A playlist intercalada foi verificada na experiência inicial (documento v0.1, p. 7), não é resultado do algoritmo acústico. A auditoria histórica, os descritores originais, a verificação de matrizes sonoras e os ensaios com usuários permanecem pendentes.
+O regulamento experimental permanece na v0.1; a consolidação v0.3 altera a direção de pesquisa, não as regras das partidas já registradas.
+
+Implementado: registros de duas batalhas, matriz curatorial de 121 valores, atribuição exata de pequena escala e testes. A playlist intercalada foi verificada na experiência inicial (documento v0.1, p. 7), é uma intercalação sequencial, não resulta da otimização nem de análise acústica. A auditoria histórica, os descritores originais, a verificação de matrizes sonoras e os ensaios com usuários permanecem pendentes.
 
 ## Próxima entrega mínima
 

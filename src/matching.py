@@ -48,6 +48,26 @@ def match(scores, threshold=None):
     return solve(0, 0)
 
 
+def validate_matrix_document(data):
+    """Validate JSON matrix metadata before indexing artist names."""
+    if not isinstance(data, dict):
+        raise ValueError('matrix document must be a JSON object')
+    for key in ('rows', 'columns', 'scores'):
+        if not isinstance(data.get(key), list):
+            raise ValueError(f'{key} must be a list')
+    rows, columns, scores = data['rows'], data['columns'], data['scores']
+    if len(rows) != len(scores):
+        raise ValueError('rows count must match scores row count')
+    if any(not isinstance(row, list) or len(row) != len(columns) for row in scores):
+        raise ValueError('columns count must match every scores row width')
+    if not scores and columns:
+        raise ValueError('empty scores require empty columns')
+    for entry in rows + columns:
+        if not isinstance(entry, dict) or not isinstance(entry.get('artist'), str):
+            raise ValueError('each row and column must have an artist string')
+    return scores
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--threshold', type=float, default=None,
@@ -55,9 +75,12 @@ def main():
     parser.add_argument('--matrix', type=Path, default=DEFAULT_MATRIX,
                         help='JSON file with rows, columns and scores')
     args = parser.parse_args()
-    data = json.loads(args.matrix.read_text(encoding='utf-8'))
-    scores = data['scores']
-    total, pairs = match(scores, args.threshold)
+    try:
+        data = json.loads(args.matrix.read_text(encoding='utf-8'))
+        scores = validate_matrix_document(data)
+        total, pairs = match(scores, args.threshold)
+    except (OSError, ValueError) as exc:
+        parser.error(str(exc))
     count = min(len(scores), len(scores[0]) if scores else 0)
     baseline = sum(scores[i][i] for i in range(count))
     print(f'Sequential baseline: {baseline}; pairs: {count}; mean {baseline/count if count else 0:.2f}')

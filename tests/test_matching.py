@@ -1,7 +1,7 @@
 import json
 import unittest
 from pathlib import Path
-from src.matching import match
+from src.matching import match, validate_matrix_document
 
 
 class MatchingTests(unittest.TestCase):
@@ -66,3 +66,26 @@ class MatchingTests(unittest.TestCase):
         self.assertEqual(match([[2], [3]], 0), (3, ((1, 0),)))
         self.assertEqual(match([], 0), (0, ()))
         self.assertEqual(match([[], []], 0), (0, ()))
+
+    def test_matrix_document_dimensions(self):
+        artist = {'artist': 'Example'}
+        self.assertEqual(validate_matrix_document({'rows': [artist], 'columns': [artist], 'scores': [[1]]}), [[1]])
+        for data in (
+            {'rows': [], 'columns': [artist], 'scores': [[1]]},
+            {'rows': [artist], 'columns': [], 'scores': [[1]]},
+            {'rows': [artist], 'columns': [artist], 'scores': [None]},
+            {'rows': [artist], 'columns': [artist], 'scores': []},
+            {'rows': [], 'columns': [artist], 'scores': []},
+        ):
+            with self.subTest(data=data):
+                with self.assertRaises(ValueError):
+                    validate_matrix_document(data)
+
+    def test_matrix_document_requires_artist_metadata(self):
+        for data in (
+            {},
+            {'rows': [{}], 'columns': [{'artist': 'Example'}], 'scores': [[1]]},
+        ):
+            with self.subTest(data=data):
+                with self.assertRaises(ValueError):
+                    validate_matrix_document(data)
