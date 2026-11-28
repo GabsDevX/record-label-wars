@@ -3,6 +3,7 @@ from functools import lru_cache
 import json
 from pathlib import Path
 import argparse
+import math
 
 DEFAULT_MATRIX = Path(__file__).resolve().parents[1] / 'experiments' / 'rlw-002-matrix.json'
 
@@ -19,8 +20,12 @@ def match(scores, threshold=None):
     m = len(scores[0]) if n else 0
     if any(len(row) != m for row in scores):
         raise ValueError('ragged matrix')
-    if any(isinstance(v, bool) or not isinstance(v, (int, float)) for row in scores for v in row):
-        raise ValueError('scores must be numbers')
+    def finite_number(v):
+        return type(v) is int or (type(v) is float and math.isfinite(v))
+    if any(not finite_number(v) for row in scores for v in row):
+        raise ValueError('scores must be finite numbers')
+    if threshold is not None and not finite_number(threshold):
+        raise ValueError('threshold must be a finite number')
     if threshold is None and n != m:
         raise ValueError('complete assignment requires square matrix')
     if m > 16 or n > 16:
@@ -52,9 +57,10 @@ def main():
     args = parser.parse_args()
     data = json.loads(args.matrix.read_text(encoding='utf-8'))
     scores = data['scores']
-    baseline = sum(scores[i][i] for i in range(len(scores)))
     total, pairs = match(scores, args.threshold)
-    print(f'Sequential baseline: {baseline}; mean {baseline/len(scores):.2f}')
+    count = min(len(scores), len(scores[0]) if scores else 0)
+    baseline = sum(scores[i][i] for i in range(count))
+    print(f'Sequential baseline: {baseline}; pairs: {count}; mean {baseline/count if count else 0:.2f}')
     print(f'Optimal total: {total}; pairs: {len(pairs)}; mean {total/len(pairs) if pairs else 0:.2f}')
     for i, j in pairs:
         print(f"{data['rows'][i]['artist']} × {data['columns'][j]['artist']}: {scores[i][j]}")

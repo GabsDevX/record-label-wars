@@ -18,7 +18,9 @@
     },
     {
       "artist": "Jorge Ben Jor",
-      "track": "Taj Mahal"
+      "track": "Taj Mahal",
+      "historical_artist_name": "Jorge Ben",
+      "historical_name_status": "pending documentary verification"
     },
     {
       "artist": "Elis Regina",
@@ -239,5 +241,23 @@
       43,
       24
     ]
-  ]
+  ],
+  "score_provenance": {
+    "method_reported": "Jaccard over manual descriptors",
+    "weights_reported": {
+      "genre": 0.375,
+      "vocal_profile": 0.25,
+      "identity_structure": 0.375
+    },
+    "raw_descriptors_available": false,
+    "source": "CCE v0.1 p. 12; reported in prior dialogue, not independently reproducible",
+    "original_dialogue_means": {
+      "sequential": 49.75,
+      "optimized": 55.7
+    },
+    "recalculated_integer_means": {
+      "sequential": 49.82,
+      "optimized": 55.64
+    }
+  }
 }

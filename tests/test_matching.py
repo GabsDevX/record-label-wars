@@ -51,3 +51,18 @@ class MatchingTests(unittest.TestCase):
         with self.assertRaises(ValueError):
             match([[1, 2]])
         self.assertEqual(match([[1, 2]], 0), (2, ((0, 1),)))
+
+    def test_rejects_nonfinite_scores_and_threshold(self):
+        for value in (float('nan'), float('inf'), float('-inf')):
+            with self.subTest(value=value):
+                with self.assertRaises(ValueError):
+                    match([[value]])
+                with self.assertRaises(ValueError):
+                    match([[1]], value)
+        with self.assertRaises(ValueError):
+            match([[1]], True)
+
+    def test_rectangular_and_empty_optional_matching(self):
+        self.assertEqual(match([[2], [3]], 0), (3, ((1, 0),)))
+        self.assertEqual(match([], 0), (0, ()))
+        self.assertEqual(match([[], []], 0), (0, ()))
