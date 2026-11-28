@@ -26,6 +26,7 @@ Python 3.10+; sem dependências externas. Na raiz:
 ```sh
 python src/matching.py
 python src/matching.py --threshold 50
+python src/matching.py --matrix outra-matriz.json
 python -m unittest discover -s tests -v
 ```
 
@@ -33,6 +34,8 @@ A matriz experimental de 121 escores reproduz 612 pontos contra 548 na ordem seq
 
 ## Documentação
 
+- [Direção vigente v0.3 — leia primeiro](docs/CURRENT_DIRECTION.md)
+- [Orientação de colaboração para agentes](AGENTS.md)
 - [Origem e princípios](docs/CONCEPT.md)
 - [Regulamento experimental](docs/RULES.md)
 - [Evidência, limites e validação](docs/RESEARCH.md)
