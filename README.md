@@ -90,6 +90,7 @@ Development follows the [Vol. I roadmap](docs/ROADMAP.md), which works over the 
 | [ELIGIBILITY](docs/ELIGIBILITY.md) | Documentary eligibility engine (Demo 01) |
 | [RULES](docs/RULES.md) | Match rules |
 | [RESEARCH](docs/RESEARCH.md) | Methods, results, limitations and validation protocols |
+| [RESEARCH THESIS](docs/RESEARCH_THESIS.md) | Technical hypotheses, measurement prospectus and open-source technology candidates |
 | [Experiments](experiments/README.md) | Match records and unresolved documentary questions |
 | [AGENTS](AGENTS.md) | Instructions for AI agents working in the repository |
 
@@ -97,7 +98,7 @@ Development follows the [Vol. I roadmap](docs/ROADMAP.md), which works over the 
 
 Contributions can take many forms. Anyone who has listened to a match can record an assessment or a discovery it prompted. Readers with discographic knowledge can correct a date, label or version. Musicians can propose finer descriptors than those used in the first matrix, and programmers can test alternative matching methods against the same data.
 
-The starting point is [an issue](https://github.com/GabsDevX/record-label-wars/issues/new); the [contribution guide](CONTRIBUTING.md) describes formats and considerations. For now, GitHub is the only collaborative environment: there is no persistent collective voting system or dedicated listening application.
+The starting point is [an issue](https://github.com/GabsDevX/record-label-wars/issues/new); the [contribution guide](CONTRIBUTING.md) describes formats and considerations, and the [Code of Conduct](CODE_OF_CONDUCT.md) sets community standards. For now, GitHub is the only collaborative environment: there is no persistent collective voting system or dedicated listening application.
 
 ---
 
