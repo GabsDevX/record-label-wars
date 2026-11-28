@@ -1,65 +1,65 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/editorial/cover-mobile.svg">
-  <img src="assets/editorial/cover.svg" alt="Record Label Wars — escuta comparativa, curadoria e algoritmos" width="100%">
+  <img src="assets/editorial/cover.svg" alt="Record Label Wars — comparative listening, curation and algorithms" width="100%">
 </picture>
 
-<p align="center"><code>Python 3.10+</code> &nbsp; <code>MIT</code> &nbsp; <code>Pesquisa musical aberta</code></p>
+<p align="center"><code>Python 3.10+</code> &nbsp; <code>MIT</code> &nbsp; <code>Open music research</code></p>
 
-Record Label Wars é um laboratório aberto de experimentação musical que reúne descoberta de repertório, história da indústria fonográfica, curadoria, escuta comparativa e otimização combinatória.
+Record Label Wars is an open laboratory for musical experimentation, bringing together repertoire discovery, the history of the recording industry, curation, comparative listening and combinatorial optimization.
 
-O projeto surgiu durante uma investigação sobre aviação que me levou ao Lockheed JetStar de Elvis Presley. O interesse pela trajetória do artista, pela administração de sua carreira e por suas referências musicais levou-me a conhecer Roy Hamilton, cantor norte-americano de rhythm and blues e gospel cuja interpretação exerceu influência sobre Elvis, particularmente em suas baladas.
+The project grew out of an investigation into aviation that led me to Elvis Presley's Lockheed JetStar. An interest in his life, the management of his career and his musical influences led me to Roy Hamilton, an American rhythm and blues and gospel singer whose interpretations influenced Elvis, particularly in his ballads.
 
-A intensidade vocal e a dramaticidade das interpretações de Hamilton despertaram minha lembrança de Evaldo Braga, cantor brasileiro conhecido como "O Ídolo Negro", que alcançou projeção nacional no início dos anos 1970 com seu repertório romântico. A afinidade que percebi entre os dois intérpretes despertou meu interesse pelas aproximações estéticas entre a música brasileira e a norte-americana, bem como pelas gravadoras que participaram da formação dessas tradições.
+Hamilton's vocal intensity and dramatic delivery reminded me of Evaldo Braga, a Brazilian singer known as "O Ídolo Negro" (The Black Idol), who rose to national prominence in the early 1970s with his romantic repertoire. The affinity I perceived between the two performers sparked my interest in the aesthetic connections between Brazilian and American music, as well as the record labels that helped shape those traditions.
 
-Dessa exploração surgiram as primeiras seleções comparativas, a elaboração de critérios curatoriais e, posteriormente, a investigação de métodos computacionais de seleção e emparelhamento de gravações.
+This exploration produced the first comparative selections, the formulation of curatorial criteria and, eventually, an investigation into computational methods for selecting and matching recordings.
 
-Cada partida coloca frente a frente dois catálogos definidos por selo, período e, quando for o caso, país. As escalações são ouvidas em serviços de streaming licenciados; o repositório guarda os critérios, as escalações, a matriz de compatibilidade, o código e as pendências documentais. As playlists podem ser ouvidas sem ler mais nada. Quem quiser ir adiante encontra aqui o regulamento, os dados e a metodologia.
+Each match brings together two catalogs defined by label, period and, where applicable, country. The lineups are heard through licensed streaming services; the repository holds the criteria, lineups, compatibility matrix, code and outstanding documentary questions. The playlists can be enjoyed on their own. Readers who wish to explore further will find the rules, data and methodology here.
 
-## Partidas e playlists
+## Matches and playlists
 
-<img src="assets/editorial/rlw-001.svg" alt="RLW-001: Sun Records versus Chess Records, 1954–1959, 22 faixas; notas individuais 4,8 e 4,5." width="100%">
+<img src="assets/editorial/rlw-001.svg" alt="RLW-001: Sun Records versus Chess Records, 1954–1959, 22 tracks; individual ratings of 4.8 and 4.5." width="100%">
 
-[▶ Sun Records](https://open.spotify.com/playlist/1I91FvwNp7GT2vRvBDQJe7) &nbsp; · &nbsp; [▶ Chess Records](https://open.spotify.com/playlist/7skDXFwPbz3AzZkC1pFrvO) &nbsp; · &nbsp; [Registro da partida](experiments/README.md#rlw-001--sun--chess-19541959)
+[▶ Sun Records](https://open.spotify.com/playlist/1I91FvwNp7GT2vRvBDQJe7) &nbsp; · &nbsp; [▶ Chess Records](https://open.spotify.com/playlist/7skDXFwPbz3AzZkC1pFrvO) &nbsp; · &nbsp; [Match record](experiments/README.md#rlw-001--sun--chess-19541959)
 
-O rockabilly e o rock and roll de Memphis contra o blues elétrico, o doo-wop e o R&B de Chicago, na segunda metade dos anos 1950. Onze artistas por lado, uma gravação por artista. Na escuta que encerrou a partida, Sun recebeu 4,8 e Chess 4,5. São notas de um único ouvinte, não um placar coletivo, e outras escutas da mesma seleção podem entrar no registro.
+Memphis rockabilly and rock and roll meet Chicago electric blues, doo-wop and R&B in the latter half of the 1950s. Eleven artists per side, one recording per artist. In the listening session that concluded the match, Sun received 4.8 and Chess 4.5. These are one listener's ratings, not a collective score, and further listening sessions using the same selection can be added to the record.
 
-<img src="assets/editorial/rlw-002.svg" alt="RLW-002: Philips / Polydor (Brasil) versus Columbia / Epic (EUA), 1971–1973; 22 faixas." width="100%">
+<img src="assets/editorial/rlw-002.svg" alt="RLW-002: Philips / Polydor (Brazil) versus Columbia / Epic (USA), 1971–1973; 22 tracks." width="100%">
 
-[▶ Philips / Polydor (BR)](https://open.spotify.com/playlist/60jvqMWapfyrHSNcI1fffV) &nbsp; · &nbsp; [▶ Columbia / Epic (EUA)](https://open.spotify.com/playlist/1ukdrPz3411V4DVRdXadHa) &nbsp; · &nbsp; [▶ Ouvir intercalado](https://open.spotify.com/playlist/6mijWmPLUiOatLceRoyw2V)
+[▶ Philips / Polydor (BR)](https://open.spotify.com/playlist/60jvqMWapfyrHSNcI1fffV) &nbsp; · &nbsp; [▶ Columbia / Epic (US)](https://open.spotify.com/playlist/1ukdrPz3411V4DVRdXadHa) &nbsp; · &nbsp; [▶ Listen to the interleaved playlist](https://open.spotify.com/playlist/6mijWmPLUiOatLceRoyw2V)
 
-Dois recortes da indústria fonográfica entre 1971 e 1973: Philips/Polydor no mercado brasileiro e Columbia/Epic no norte-americano. A seleção brasileira vai de Evaldo Braga a Luiz Melodia, passando por MPB, soul, rock e canção romântica; a norte-americana vai de The Manhattans a Loggins & Messina, entre soul, rock, country e pop. São 11 artistas por lado, distribuídos em 11 rodadas de escuta comparativa. A playlist intercalada reúne as 22 faixas, em cerca de 84 minutos, na ordem original das escalações, sem otimização. O resultado final ainda não foi registrado, e a elegibilidade discográfica de cada fonograma está em auditoria.
+Two segments of the recording industry between 1971 and 1973: Philips/Polydor in the Brazilian market and Columbia/Epic in the American market. The Brazilian selection ranges from Evaldo Braga to Luiz Melodia, encompassing MPB, soul, rock and romantic song; the American selection ranges from The Manhattans to Loggins & Messina, spanning soul, rock, country and pop. There are eleven artists per side, arranged into eleven rounds of comparative listening. The interleaved playlist contains all 22 tracks, approximately 84 minutes, in the original lineup order, without optimization. The final result has yet to be recorded, and the discographic eligibility of each recording remains under audit.
 
-[Escalações, critérios e histórico](experiments/README.md) · [Propor uma partida](https://github.com/GabsDevX/record-label-wars/issues/new)
+[Lineups, criteria and history](experiments/README.md) · [Propose a match](https://github.com/GabsDevX/record-label-wars/issues/new)
 
-## AD, RLW e CCE
+## AD, RLW and CCE
 
-O laboratório trabalha com duas formas de escuta, que compartilham um núcleo técnico:
+The laboratory works with two listening formats that share a technical core:
 
-- **AD — Associative Discovery:** descoberta a partir de relações explícitas entre gravações, artistas e contextos, sejam elas artísticas, históricas ou culturais. No desenho experimental original, uma gravação conhecida pelo ouvinte serve de âncora para uma desconhecida. A redescoberta de repertório esquecido é uma extensão proposta depois.
-- **RLW — Record Label Wars:** confrontos curatoriais com recorte, escalação, regulamento versionado e julgamento humano. *Wars* designa rivalidade artística em sentido figurado; votação e placar são opcionais.
-- **CCE — Competitive Catalog Engine:** o núcleo de elegibilidade, associação e emparelhamento, ainda em fase experimental. Se um dia se tornar API ou biblioteca autônoma, poderá ganhar nome próprio sem alterar a história do laboratório.
+- **AD — Associative Discovery:** discovery through explicit artistic, historical or cultural relationships between recordings, artists and contexts. In the original experimental design, a recording familiar to the listener serves as an anchor for an unfamiliar one. Rediscovering forgotten repertoire was proposed as a later extension.
+- **RLW — Record Label Wars:** curatorial matches with a defined scope, lineups, versioned rules and human judgment. *Wars* denotes artistic rivalry in a figurative sense; voting and scores are optional.
+- **CCE — Competitive Catalog Engine:** the core for eligibility, association and matching, still experimental. If it eventually becomes an independent API or library, it may acquire a name of its own without altering the laboratory's history.
 
-A parte difícil é traduzir a intenção de quem escuta em critérios explícitos sem confundir afinidade musical com superioridade artística. Selo, período, versão do fonograma e evidência documental determinam se uma gravação pode entrar em campo; descritores e pesos orientam com quem ela deve ser ouvida.
+The difficult part is translating a listener's intentions into explicit criteria without confusing musical affinity with artistic superiority. Labels, periods, recording versions and documentary evidence determine whether a recording may enter the lineup; descriptors and weights guide the choice of its counterpart.
 
-## Experimento de emparelhamento
+## Matching experiment
 
-<img src="assets/editorial/experiment.svg" alt="Matriz 11 × 11: sequencial 548; ótimo completo 612; com limiar 50, 527 pontos em sete pares." width="100%">
+<img src="assets/editorial/experiment.svg" alt="11 × 11 matrix: sequential 548; full optimum 612; threshold 50, 527 points across seven pairs." width="100%">
 
-Na RLW-002, uma matriz de 121 escores curatoriais, com cada artista brasileiro avaliado contra cada artista norte-americano, alimenta uma atribuição bipartida de peso máximo. O protótipo resolve o problema por programação dinâmica exata e admite gravações sem par quando nenhum adversário atinge o limiar, em vez de completar a chave com confrontos fracos.
+In RLW-002, a matrix of 121 curatorial scores, with each Brazilian artist assessed against each American artist, feeds a maximum-weight bipartite assignment. The prototype solves the problem through exact dynamic programming and allows recordings to remain unmatched when no counterpart reaches the threshold, rather than filling the bracket with weak matches.
 
-| Distribuição | Pontos | Pares |
+| Assignment | Points | Pairs |
 |---|---:|---:|
-| Sequencial | 548 | 11 |
-| Ótimo completo | 612 | 11 |
-| Limiar 50, pares opcionais | 527 | 7 |
+| Sequential | 548 | 11 |
+| Full optimum | 612 | 11 |
+| Threshold 50, optional pairs | 527 | 7 |
 
-O cálculo a partir da matriz é reproduzível; a geração dos escores, não, porque os descritores manuais originais não foram preservados. Os escores são ilustrativos: não houve análise acústica, treinamento de modelo nem validação com ouvintes, e a elegibilidade histórica das gravações segue em auditoria.
+The calculation from the matrix is reproducible; the generation of the scores is not, because the original manual descriptors were not preserved. The scores are illustrative: no acoustic analysis, model training or listener validation has been performed, and historical eligibility remains under audit.
 
-[Metodologia e resultados](docs/RESEARCH.md) · [Matriz JSON](experiments/rlw-002-matrix.json) · [Código](src/matching.py)
+[Methodology and results](docs/RESEARCH.md) · [JSON matrix](experiments/rlw-002-matrix.json) · [Code](src/matching.py)
 
-## Execução local
+## Running locally
 
-O código roda com Python 3.10 ou superior e não tem dependências externas.
+The code runs on Python 3.10 or later and has no external dependencies.
 
 ```bash
 git clone https://github.com/GabsDevX/record-label-wars.git
@@ -69,33 +69,33 @@ python src/matching.py --threshold 50
 python -m unittest discover -s tests -v
 ```
 
-Outra matriz no mesmo formato pode ser avaliada com:
+Another matrix in the same format can be evaluated with:
 
 ```bash
-python src/matching.py --matrix outra-matriz.json
+python src/matching.py --matrix another-matrix.json
 ```
 
-## Pesquisa em andamento
+## Ongoing research
 
-A próxima etapa é documentar as relações e a elegibilidade dos 22 fonogramas da RLW-002, que funcionam como conjunto piloto. Duas perguntas orientam o trabalho. A primeira é se uma curadoria apoiada em fontes e regras persistentes oferece algo que um assistente conversacional bem instruído não oferece. A segunda é se ouvir em pares, com ou sem moldura competitiva, altera de fato a experiência de descoberta.
+The next step is to document the relationships and eligibility of the 22 RLW-002 recordings, which serve as the pilot dataset. Two questions guide this work. First, whether curation supported by sources and persistent rules offers something a well-instructed conversational assistant does not. Second, whether listening in pairs, with or without a competitive framework, actually changes the discovery experience.
 
-| Documento | Conteúdo |
+| Document | Contents |
 |---|---|
-| [CONCEPT](docs/CONCEPT.md) | Origem do projeto e princípios |
-| [CURRENT_DIRECTION](docs/CURRENT_DIRECTION.md) | Direção vigente e decisões posteriores aos documentos de concepção |
-| [RULES](docs/RULES.md) | Regulamento das partidas |
-| [RESEARCH](docs/RESEARCH.md) | Métodos, resultados, limitações e protocolos de validação |
-| [Experimentos](experiments/README.md) | Registro das partidas e pendências documentais |
-| [AGENTS](AGENTS.md) | Instruções para agentes de IA que trabalham no repositório |
+| [CONCEPT](docs/CONCEPT.md) | Project origins and principles |
+| [CURRENT_DIRECTION](docs/CURRENT_DIRECTION.md) | Current direction and decisions subsequent to the concept documents |
+| [RULES](docs/RULES.md) | Match rules |
+| [RESEARCH](docs/RESEARCH.md) | Methods, results, limitations and validation protocols |
+| [Experiments](experiments/README.md) | Match records and unresolved documentary questions |
+| [AGENTS](AGENTS.md) | Instructions for AI agents working in the repository |
 
-## Contribuições
+## Contributions
 
-Há espaço para contribuições de naturezas diferentes. Quem ouviu uma partida pode registrar a própria avaliação ou uma descoberta que ela provocou. Quem conhece discografia pode corrigir uma data, um selo ou uma versão. Músicos podem propor descritores mais finos do que os usados na primeira matriz, e quem programa pode testar outros métodos de emparelhamento contra os mesmos dados.
+Contributions can take many forms. Anyone who has listened to a match can record an assessment or a discovery it prompted. Readers with discographic knowledge can correct a date, label or version. Musicians can propose finer descriptors than those used in the first matrix, and programmers can test alternative matching methods against the same data.
 
-O ponto de partida é [uma issue](https://github.com/GabsDevX/record-label-wars/issues/new); o [guia de contribuição](CONTRIBUTING.md) descreve formatos e cuidados. Por enquanto, o GitHub é o único espaço de colaboração: não há votação coletiva persistente nem aplicativo de escuta próprio.
+The starting point is [an issue](https://github.com/GabsDevX/record-label-wars/issues/new); the [contribution guide](CONTRIBUTING.md) describes formats and considerations. For now, GitHub is the only collaborative environment: there is no persistent collective voting system or dedicated listening application.
 
 ---
 
-Código original sob licença [MIT](LICENSE), que não abrange direitos de terceiros sobre gravações, obras, capas ou marcas. Projeto independente, sem afiliação com gravadoras ou plataformas e sem plano comercial em curso. As músicas são ouvidas em serviços externos licenciados (os links atuais apontam para o Spotify); o repositório não hospeda áudio, e o protótipo não usa API de streaming. A visibilidade pública das playlists para outras contas ainda não foi confirmada.
+Original code under the [MIT](LICENSE) license, which does not cover third-party rights in recordings, compositions, artwork or trademarks. An independent project with no affiliation with record labels or platforms and no current commercial plan. Music is heard through licensed external services (the current links point to Spotify); the repository does not host audio, and the prototype uses no streaming API. Public playlist visibility for other accounts has not yet been confirmed.
 
 <sub>GabsDevX / Record Label Wars</sub>

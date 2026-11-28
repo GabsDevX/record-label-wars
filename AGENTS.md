@@ -1,29 +1,31 @@
-# Instruções para agentes
+# Instructions for agents
 
-Estas instruções valem para qualquer agente de IA que proponha ou implemente mudanças neste repositório.
+These instructions apply to any AI agent proposing or implementing changes in this repository.
 
-## Leitura obrigatória
+## Required reading
 
-Antes de propor ou implementar mudanças, leia `README.md`, `docs/CURRENT_DIRECTION.md`, `docs/RULES.md`, `docs/RESEARCH.md` e `experiments/README.md`.
+Before proposing or implementing changes, read `README.md`, `docs/CURRENT_DIRECTION.md`, `docs/RULES.md`, `docs/RESEARCH.md` and `experiments/README.md`.
 
-## Escopo e evidência
+## Scope and evidence
 
-- O escopo atual é definido pela direção aprovada pelo mantenedor em `docs/CURRENT_DIRECTION.md`. Os PDFs v0.1 e v0.2 e os registros antigos documentam a evolução do projeto; não restaure decisões superadas apenas para reproduzir um documento histórico.
-- Em caso de conflito entre fontes, documente a divergência, a data, a fonte e a decisão proposta. Não silencie nem reescreva a evidência histórica. Mudanças de direção exigem aprovação humana.
-- Separe fato confirmado, relato, hipótese, avaliação subjetiva e resultado de simulação. Não invente fontes, datas, vínculos ou resultados.
-- Preserve o experimento original e a matriz de 121 escores. Uma nova matriz ou metodologia recebe nova versão. Documente alterações, parâmetros, limiares e resultados.
+- The current scope is defined by the direction approved by the maintainer in `docs/CURRENT_DIRECTION.md`. The v0.1 and v0.2 PDFs and earlier records document the project's evolution; do not restore superseded decisions merely to reproduce a historical document.
+- When sources conflict, document the discrepancy, date, source and proposed decision. Do not suppress or rewrite historical evidence. Changes of direction require human approval.
+- Distinguish confirmed facts, reported claims, hypotheses, subjective assessments and simulation results. Do not invent sources, dates, relationships or results.
+- Preserve the original experiment and its 121-score matrix. Assign a new version to any new matrix or methodology. Document changes, parameters, thresholds and results.
 
-## Fluxo de trabalho
+## Workflow
 
-- Trabalhe em branches e pull requests. Revise o diff real, rode os testes quando possível, declare o que não foi executado e não faça merge sem autorização do mantenedor.
-- ChatGPT e Claude podem alternar entre implementação e revisão independente; a decisão final é do mantenedor.
+- Work in branches and pull requests. Review the actual diff, run tests when possible, disclose what was not run and do not merge without the maintainer's authorization.
+- ChatGPT and Claude may alternate between implementation and independent review; the final decision rests with the maintainer.
 
-## Limites
+## Boundaries
 
-- Não expanda o projeto para uma startup, para integração obrigatória com streaming ou para análise acústica sem decisão explícita do mantenedor.
-- Não hospede áudio protegido, não colete dados de plataformas sem autorização e não exponha material privado ou credenciais.
-- Mantenha o código simples e a experiência divertida.
+- Do not expand the project into a startup, mandatory streaming integration or acoustic analysis without the maintainer's explicit decision.
+- Do not host protected audio, collect platform data without authorization or disclose private material or credentials.
+- Keep the code simple and the experience enjoyable.
 
-## Documentação
+## Documentation
 
-A documentação é escrita na voz do mantenedor e se dirige a leitores humanos: pesquisadores, desenvolvedores, músicos e entusiastas. Cada arquivo tem um registro próprio: o README apresenta o projeto, `docs/RULES.md` é normativo, `docs/RESEARCH.md` é metodológico, `experiments/README.md` é histórico e curatorial, e este arquivo é operacional. Evite tom de resposta conversacional, advertências repetidas e frases de efeito. Revisões de linguagem não alteram regras, resultados, algoritmos ou decisões.
+Documentation is written in the maintainer's voice for human readers: researchers, developers, musicians and enthusiasts. Each file has its own register: the README introduces the project, `docs/RULES.md` is normative, `docs/RESEARCH.md` is methodological, `experiments/README.md` is historical and curatorial, and this file is operational. Avoid conversational-response prose, repetitive caveats and slogans. Editorial revisions do not change rules, results, algorithms or decisions.
+
+English is the repository's official documentation language. Preserve original titles of recordings, historical source titles and identifiers. Contributions may be submitted in English or Portuguese.
