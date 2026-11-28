@@ -4,11 +4,16 @@
 
 Um laboratório independente de experimentação musical. Nasceu de uma conversa sobre aviação que levou a Elvis Presley, Roy Hamilton, Evaldo Braga e a um campeonato imaginário entre gravadoras. A ideia é explorar catálogos, montar seleções, ouvir, discutir e registrar descobertas — sem transformar o hobby em obrigação.
 
-## O que fazemos
+## Uma ideia, três dimensões
 
-- **Record Label Wars (RLW):** competições curatoriais entre gravadoras, países ou épocas.
-- **Associative Discovery (AD):** descoberta musical por relações explícitas entre gravações, com familiaridade avaliada pelo ouvinte.
-- **Competitive Catalog Engine (CCE):** experimentos de elegibilidade, associação e otimização de pares. Não é um sistema acústico implementado.
+**CCE — Competitive Catalog Engine** é o núcleo tecnológico em desenvolvimento: elegibilidade, associação e otimização de pares. A implementação atual resolve a atribuição sobre escores fornecidos, sem análise acústica.
+
+| Experiência | O que explorar |
+|---|---|
+| **Associative Discovery (AD)** | Descubra música por relações explícitas entre gravações, com familiaridade avaliada pelo ouvinte. |
+| **Record Label Wars (RLW)** | Coloque gravadoras, países ou épocas em confronto artístico. Ouça, compare e forme seu próprio julgamento. |
+
+Record Label Wars continua sendo o nome do laboratório e de sua experiência competitiva. *Wars* é uma metáfora de rivalidade musical. Uma eventual API do CCE poderá ter identidade própria; não há compromisso comercial atual.
 
 ## Primeiras partidas
 
