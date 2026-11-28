@@ -1,4 +1,4 @@
-<img src="../assets/editorial/archive.svg" alt="O que já ouvimos — registro das partidas" width="100%">
+<img src="../assets/editorial/archive.svg" alt="Registro das partidas" width="100%">
 
 [Início](../README.md) · [Origem](../docs/CONCEPT.md) · [Regulamento](../docs/RULES.md) · [Pesquisa](../docs/RESEARCH.md) · [Direção vigente](../docs/CURRENT_DIRECTION.md) · [Partidas](../experiments/README.md) · [Contribuir](../CONTRIBUTING.md)
 

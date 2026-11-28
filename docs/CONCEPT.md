@@ -1,4 +1,4 @@
-<img src="../assets/editorial/concept.svg" alt="Um disco leva a outro — origem do laboratório" width="100%">
+<img src="../assets/editorial/concept.svg" alt="Origem do projeto — contexto e princípios" width="100%">
 
 [Início](../README.md) · [Origem](../docs/CONCEPT.md) · [Regulamento](../docs/RULES.md) · [Pesquisa](../docs/RESEARCH.md) · [Direção vigente](../docs/CURRENT_DIRECTION.md) · [Partidas](../experiments/README.md) · [Contribuir](../CONTRIBUTING.md)
 
