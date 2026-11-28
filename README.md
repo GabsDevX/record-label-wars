@@ -5,6 +5,8 @@
 
 <p align="center"><code>Python 3.10+</code> &nbsp; <code>MIT</code> &nbsp; <code>Open music research</code></p>
 
+<p align="center"><a href="https://gabsdevx.github.io/record-label-wars/"><strong>CCE Live Lab — Interactive matching experiment</strong></a> &nbsp; · &nbsp; <a href="#live-lab">Local preview</a></p>
+
 Record Label Wars is an open laboratory for musical experimentation, bringing together repertoire discovery, the history of the recording industry, curation, comparative listening and combinatorial optimization.
 
 The project grew out of an investigation into aviation that led me to Elvis Presley's Lockheed JetStar. An interest in his life, the management of his career and his musical influences led me to Roy Hamilton, an American rhythm and blues and gospel singer whose interpretations influenced Elvis, particularly in his ballads.
