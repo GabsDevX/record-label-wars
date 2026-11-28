@@ -41,21 +41,21 @@
           "value": 1971,
           "source": "https://immub.org/artista/evaldo-braga",
           "reviewed": false,
-          "note": "Relato registrado em experiments/README.md; data do LP, não identidade da faixa digital."
+          "note": "Claim recorded in experiments/README.md; LP date, not the identity of the digital track."
         },
         {
           "field": "release_year",
           "value": 1972,
           "source": "https://dicionariompb.com.br/artista/evaldo-braga/",
           "reviewed": false,
-          "note": "Relato registrado em experiments/README.md; primeiro LP."
+          "note": "Claim recorded in experiments/README.md; first LP."
         },
         {
           "field": "release_label",
           "value": "Polydor",
           "source": "https://immub.org/artista/evaldo-braga",
           "reviewed": false,
-          "note": "Relato registrado em experiments/README.md; catálogo 2451 005."
+          "note": "Claim recorded in experiments/README.md; catalog 2451 005."
         }
       ]
     },
