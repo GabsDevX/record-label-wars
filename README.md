@@ -1,17 +1,15 @@
 <picture>
   <source media="(max-width: 600px)" srcset="assets/editorial/cover-mobile.svg">
-  <img src="assets/editorial/cover.svg" alt="Record Label Wars — Music. History. Algorithms. O prazer de descobrir o próximo disco." width="100%">
+  <img src="assets/editorial/cover.svg" alt="Record Label Wars — Curadoria musical e algoritmos" width="100%">
 </picture>
 
 <p align="center"><code>Python 3.10+</code> &nbsp; <code>MIT</code> &nbsp; <code>Open music research</code></p>
-
-**E se as gravadoras tivessem que escalar seus melhores artistas para uma partida?**
 
 Record Label Wars é um laboratório open source sobre descoberta musical, curadoria histórica e algoritmos. Tudo começou com uma investigação sobre aviação, passou por Elvis Presley e Roy Hamilton e acabou numa comparação com Evaldo Braga. Daí vieram as seleções, as regras, as primeiras partidas e um problema de otimização.
 
 Aqui você pode simplesmente ouvir uma experiência criada por outra pessoa, propor a sua ou investigar o código que organiza os confrontos.
 
-## Na vitrola
+## Partidas e playlists
 
 <img src="assets/editorial/rlw-001.svg" alt="RLW-001: Sun Records versus Chess Records, 1954–1959, 22 faixas; notas individuais 4,8 e 4,5." width="100%">
 
@@ -27,7 +25,7 @@ Dois recortes da indústria fonográfica entre 1971 e 1973: Philips/Polydor no m
 
 [Escalações, critérios e histórico](experiments/README.md) · [Propor uma experiência](https://github.com/GabsDevX/record-label-wars/issues/new)
 
-## Por trás da seleção
+## AD, RLW e CCE
 
 O projeto explora duas experiências e um núcleo tecnológico:
 
@@ -37,7 +35,7 @@ O projeto explora duas experiências e um núcleo tecnológico:
 
 O desafio é transformar a intenção de quem escuta em critérios explícitos, sem confundir afinidade musical com superioridade artística. Gravadora, período, versão do fonograma e evidência documental podem definir elegibilidade; descritores e pesos podem orientar a associação.
 
-## O primeiro experimento
+## Experimento de emparelhamento
 
 <img src="assets/editorial/experiment.svg" alt="Matriz 11 × 11: sequencial 548; ótimo completo 612; com limiar 50, 527 pontos em sete pares." width="100%">
 
@@ -83,7 +81,7 @@ O próximo passo é documentar relações e elegibilidade dos fonogramas do pilo
 | Registro de escuta | [Experimentos](experiments/README.md) |
 | Colaboração entre agentes | [AGENTS](AGENTS.md) |
 
-## Contribua com a próxima faixa
+## Contribuições
 
 Um ouvinte pode registrar uma descoberta. Um colecionador pode corrigir uma referência discográfica. Um músico pode propor descritores. Um desenvolvedor pode experimentar outro método de emparelhamento.
 
@@ -93,4 +91,4 @@ Um ouvinte pode registrar uma descoberta. Um colecionador pode corrigir uma refe
 
 Código original sob [MIT](LICENSE). Projeto independente, sem afiliação ou plano comercial vigente. As músicas são ouvidas em serviços externos licenciados; os links atuais apontam ao Spotify. Não hospedamos áudio nem usamos API de streaming neste protótipo. A disponibilidade pública das playlists não foi confirmada para terceiros. Os direitos de terceiros não são abrangidos pela licença.
 
-<sub>GabsDevX / Record Label Wars · A diversão vem primeiro.</sub>
+<sub>GabsDevX / Record Label Wars</sub>

@@ -1,4 +1,4 @@
-<img src="../assets/editorial/rules.svg" alt="As regras do jogo — regulamento experimental v0.1" width="100%">
+<img src="../assets/editorial/rules.svg" alt="Regulamento experimental v0.1" width="100%">
 
 [Início](../README.md) · [Origem](../docs/CONCEPT.md) · [Regulamento](../docs/RULES.md) · [Pesquisa](../docs/RESEARCH.md) · [Direção vigente](../docs/CURRENT_DIRECTION.md) · [Partidas](../experiments/README.md) · [Contribuir](../CONTRIBUTING.md)
 

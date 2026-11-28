@@ -1,4 +1,4 @@
-<img src="../assets/editorial/research.svg" alt="Da escuta à evidência — registro de pesquisa" width="100%">
+<img src="../assets/editorial/research.svg" alt="Registro de pesquisa" width="100%">
 
 [Início](../README.md) · [Origem](../docs/CONCEPT.md) · [Regulamento](../docs/RULES.md) · [Pesquisa](../docs/RESEARCH.md) · [Direção vigente](../docs/CURRENT_DIRECTION.md) · [Partidas](../experiments/README.md) · [Contribuir](../CONTRIBUTING.md)
 

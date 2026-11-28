@@ -1,4 +1,4 @@
-<img src="../assets/editorial/direction.svg" alt="O norte do laboratório — direção vigente v0.3" width="100%">
+<img src="../assets/editorial/direction.svg" alt="Direção do projeto — v0.3" width="100%">
 
 [Início](../README.md) · [Origem](../docs/CONCEPT.md) · [Regulamento](../docs/RULES.md) · [Pesquisa](../docs/RESEARCH.md) · [Direção vigente](../docs/CURRENT_DIRECTION.md) · [Partidas](../experiments/README.md) · [Contribuir](../CONTRIBUTING.md)
 
