@@ -1,26 +1,26 @@
-<img src="../assets/editorial/rules.svg" alt="Regulamento experimental v0.1" width="100%">
+<img src="../assets/editorial/rules.svg" alt="Experimental rules v0.1" width="100%">
 
-[Início](../README.md) · [Origem](../docs/CONCEPT.md) · [Regulamento](../docs/RULES.md) · [Pesquisa](../docs/RESEARCH.md) · [Direção vigente](../docs/CURRENT_DIRECTION.md) · [Partidas](../experiments/README.md) · [Contribuir](../CONTRIBUTING.md)
+[Home](../README.md) · [Origins](../docs/CONCEPT.md) · [Rules](../docs/RULES.md) · [Research](../docs/RESEARCH.md) · [Current direction](../docs/CURRENT_DIRECTION.md) · [Matches](../experiments/README.md) · [Contribute](../CONTRIBUTING.md)
 
-# Regulamento experimental — v0.1
+# Experimental rules — v0.1
 
-Este regulamento reconstrói as decisões tomadas durante as partidas RLW-001 e RLW-002. Tem caráter experimental e poderá ser revisto à medida que novas partidas exponham casos que ele não cobre.
+These rules reconstruct the decisions made during matches RLW-001 and RLW-002. They are experimental and may be revised as new matches expose cases they do not cover.
 
-<img src="../assets/editorial/rules-flow.svg" alt="Recorte, convocação, homologação, escuta e registro." width="100%">
+<img src="../assets/editorial/rules-flow.svg" alt="Scope, nomination, approval, listening and record." width="100%">
 
-## Regras da partida
+## Match rules
 
-1. **Recorte.** A modalidade, o período e o universo elegível são definidos antes da convocação.
-2. **Escalação.** Na modalidade gravadoras, cada lado convoca até 11 artistas distintos, com uma gravação por artista. Vagas que não puderem ser preenchidas com gravações elegíveis permanecem vagas.
-3. **Elegibilidade da gravação.** A gravação deve ter sido lançada pelo selo elegível dentro do período. Uma remasterização pode representar a gravação de época; uma regravação posterior, não.
-4. **Emenda 001 — subsidiárias.** Selos subsidiários são admitidos quando o vínculo empresarial e produtivo com o selo principal estiver documentado no período da partida. Distribuição ou aquisição posterior não basta para estabelecer o vínculo. Deve-se evitar a dupla representação de um mesmo selo subsidiário.
-5. **Emenda 002 — reabertura e congelamento.** Se a elegibilidade de alguma gravação mudar antes da homologação, a convocação é reaberta; as substituições devem ser justificadas, e as candidaturas que continuam elegíveis são preservadas. Iniciada a escuta, as escalações ficam congeladas. Correções técnicas que envolvam a mesma gravação são permitidas e devem ser registradas.
-6. **Emenda 003 — indicadores comerciais (proposta exploratória).** Execução em rádio, vendas, presença em jukebox, permanência em paradas e indicadores de relevância podem informar a seleção. A ausência de dados não equivale a valor zero. Os pesos e as fontes de cada indicador devem ser declarados antes do uso.
-7. **Separação de juízos.** O julgamento estético humano é mantido separado da avaliação documental e dos indicadores comerciais.
-8. **Emparelhamento.** O emparelhamento pode considerar afinidade musical e a finalidade da partida. Candidatos podem ficar sem par; nenhum confronto de baixa qualidade é imposto apenas para completar a chave.
-9. **Registro.** Cada partida registra resultado, escalações, data e versão do regulamento aplicada. Avaliações individuais são registradas como tais e não valem como julgamento coletivo.
-10. **Escuta.** A escuta acontece em serviços autorizados. O laboratório não distribui fonogramas.
+1. **Scope.** The format, period and eligible universe are defined before nominations.
+2. **Lineup.** In the record label format, each side nominates up to 11 distinct artists, with one recording per artist. Positions that cannot be filled with eligible recordings remain vacant.
+3. **Recording eligibility.** The recording must have been released by an eligible label within the period. A remaster may represent the period recording; a later re-recording may not.
+4. **Amendment 001 — subsidiaries.** Subsidiary labels are admitted when their corporate and production relationship with the principal label is documented within the match period. Distribution or subsequent acquisition is insufficient to establish the relationship. Double representation of the same subsidiary label should be avoided.
+5. **Amendment 002 — reopening and freezing.** If the eligibility of a recording changes before approval, nominations are reopened; substitutions must be justified and candidates that remain eligible are retained. Once listening begins, the lineups are frozen. Technical corrections involving the same recording are permitted and must be recorded.
+6. **Amendment 003 — commercial indicators (exploratory proposal).** Radio airplay, sales, jukebox presence, chart longevity and relevance indicators may inform selection. Missing data does not amount to zero. The weights and sources of each indicator must be declared before use.
+7. **Separation of judgments.** Human aesthetic judgment is kept separate from documentary assessment and commercial indicators.
+8. **Matching.** Matching may consider musical affinity and the purpose of the match. Candidates may remain unmatched; no low-quality pairing is imposed merely to complete the bracket.
+9. **Record.** Each match records its result, lineups, date and applicable rule version. Individual assessments are recorded as such and do not constitute collective judgment.
+10. **Listening.** Listening takes place through authorized services. The laboratory does not distribute recordings.
 
-## Alterações
+## Amendments
 
-Toda nova regra recebe número de versão explícito. Nenhuma alteração retroage silenciosamente sobre partidas já registradas.
+Every new rule receives an explicit version number. No change is silently applied retroactively to matches already recorded.

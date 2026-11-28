@@ -1,31 +1,31 @@
-<img src="../assets/editorial/concept.svg" alt="Origem do projeto — contexto e princípios" width="100%">
+<img src="../assets/editorial/concept.svg" alt="Project origins — context and principles" width="100%">
 
-[Início](../README.md) · [Origem](../docs/CONCEPT.md) · [Regulamento](../docs/RULES.md) · [Pesquisa](../docs/RESEARCH.md) · [Direção vigente](../docs/CURRENT_DIRECTION.md) · [Partidas](../experiments/README.md) · [Contribuir](../CONTRIBUTING.md)
+[Home](../README.md) · [Origins](../docs/CONCEPT.md) · [Rules](../docs/RULES.md) · [Research](../docs/RESEARCH.md) · [Current direction](../docs/CURRENT_DIRECTION.md) · [Matches](../experiments/README.md) · [Contribute](../CONTRIBUTING.md)
 
-# Origem e princípios
+# Origins and principles
 
-## Como o projeto começou
+## How the project began
 
-O ponto de partida foi a engenharia do KC-390 e das aeronaves que concorrem com ele. Ao pesquisar celebridades ligadas à aviação, encontrei uma publicação sobre o Lockheed JetStar (L-1329) de 1962 que pertenceu a Elvis Presley, com pintura vermelha de faixas brancas e um interior em veludo vermelho que ele próprio desenhou. Depois de décadas abandonado no deserto do Novo México e leiloado em 2023, o JetStar teve a fuselagem convertida em motorhome e passou a circular como atração itinerante ([AOPA, 2024](https://www.aopa.org/news-and-media/all-news/2024/july/25/jimmys-world-elvismobile)). A história da frota de Elvis me levou de volta às gravações dele e, a partir delas, à forma como sua carreira foi administrada e às influências que ele absorveu.
+The starting point was the engineering of the KC-390 and the aircraft competing with it. While researching celebrities associated with aviation, I came across an article about Elvis Presley's 1962 Lockheed JetStar (L-1329), painted red with white stripes and featuring a red velvet interior he designed himself. After decades abandoned in the New Mexico desert and an auction in 2023, the JetStar's fuselage was converted into a motorhome and began touring as a mobile attraction ([AOPA, 2024](https://www.aopa.org/news-and-media/all-news/2024/july/25/jimmys-world-elvismobile)). The story of Elvis's fleet led me back to his recordings, the management of his career and the influences he absorbed.
 
-Nessa altura, a integração do Spotify com um assistente conversacional permitiu montar playlists com um contexto deliberado, cada faixa escolhida por uma razão. Foi assim que descobri Roy Hamilton, e foi ouvindo Roy Hamilton que me lembrei de Evaldo Braga. A aproximação entre os dois abriu uma comparação mais ampla entre tradições musicais, da qual nasceu a seleção Brasil × EUA. Antes dela, a partida Sun × Chess já tinha dado forma ao regulamento.
+At that point, Spotify's integration with a conversational assistant made it possible to assemble playlists with deliberate context, each track chosen for a reason. That was how I discovered Roy Hamilton, and listening to Hamilton reminded me of Evaldo Braga. Bringing the two together opened a broader comparison between musical traditions, which gave rise to the Brazil versus USA selection. Before that, the Sun versus Chess match had already shaped the rules.
 
-O percurso não foi linear, mas cada passo tem uma relação compreensível com o anterior. Ele também mostrou que descobrir um intérprete desconhecido, reencontrar um repertório esquecido e organizar uma curadoria são experiências diferentes, e que a direção de cada uma depende de quem está ouvindo.
+The journey was not linear, but each step bears an intelligible relationship to the previous one. It also showed that discovering an unfamiliar performer, rediscovering forgotten repertoire and organizing a curated selection are different experiences, each shaped by the listener.
 
-A primeira imagem que usei para descrever a ideia foi a de um Football Manager da indústria fonográfica mundial, com gravadoras no lugar de clubes e artistas no lugar de jogadores. Essa analogia é só uma metáfora e não envolve nenhuma afiliação com o jogo. Ela ajudou a imaginar escalações e regras, mas a escuta veio antes da competição e continua sendo o motivo principal do laboratório.
+The first image I used to describe the idea was a Football Manager for the global recording industry, with labels in place of clubs and artists in place of players. The analogy is a metaphor and implies no affiliation with the game. It helped me imagine lineups and rules, but listening preceded competition and remains the principal motivation for the laboratory.
 
-<img src="../assets/editorial/discovery-path.svg" alt="Percurso de descoberta: aviação, Elvis, Roy Hamilton, Evaldo Braga e curadoria." width="100%">
+<img src="../assets/editorial/discovery-path.svg" alt="Discovery path: aviation, Elvis, Roy Hamilton, Evaldo Braga and curation." width="100%">
 
-## Princípios
+## Principles
 
-O laboratório organiza experiências de escuta; a distribuição das gravações cabe aos serviços licenciados. Por isso o núcleo técnico precisa funcionar sem depender de uma plataforma específica, e os links para o Spotify são apenas o meio de reprodução usado até agora.
+The laboratory organizes listening experiences; distribution of recordings belongs to licensed services. The technical core therefore needs to operate independently of any particular platform, and Spotify links are simply the means of playback used so far.
 
-Informação histórica só entra no registro com procedência. Quando duas fontes divergem sobre uma data, um selo ou uma versão, a divergência fica visível no documento, sem ser resolvida por conveniência.
+Historical information enters the record only with provenance. When two sources disagree on a date, a label or a version, that discrepancy remains visible in the documentation rather than being resolved for convenience.
 
-Semelhança estética, recomendação algorítmica e influência documentada são relações de natureza diferente e são registradas separadamente. Duas gravações podem soar próximas sem que uma tenha influenciado a outra, e um sistema de recomendação pode associá-las por motivos que nada têm a ver com nenhuma das duas coisas.
+Aesthetic similarity, algorithmic recommendation and documented influence are distinct kinds of relationship and are recorded separately. Two recordings may sound alike without one having influenced the other, and a recommendation system may associate them for reasons unrelated to either.
 
-O algoritmo serve para organizar comparações e explicitar critérios. Ele não mede valor artístico, e um escore alto de compatibilidade não diz qual gravação é melhor.
+The algorithm organizes comparisons and makes criteria explicit. It does not measure artistic merit, and a high compatibility score does not indicate which recording is better.
 
-Músicos, ouvintes e curadores podem criar juntos, e a competição é um formato possível entre outros. Uma partida pode terminar sem placar e ainda assim produzir boas descobertas.
+Musicians, listeners and curators can create together, and competition is one possible format among others. A match can end without a score and still yield worthwhile discoveries.
 
-Até aqui, a experiência foi individual. Se esse formato tem utilidade para outras pessoas, e em que condições, é uma hipótese que ainda precisa ser testada.
+So far, the experience has been individual. Whether the format is useful to other people, and under what conditions, remains a hypothesis to be tested.

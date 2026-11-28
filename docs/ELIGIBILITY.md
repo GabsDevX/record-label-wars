@@ -1,18 +1,18 @@
-# CCE — Elegibilidade documental 0.1.0
+# CCE — Documentary eligibility 0.1.0
 
-O módulo [eligibility.py](../src/eligibility.py) avalia um candidato contra uma política declarada de período e selos. A entrada JSON registra afirmações sobre um lançamento proposto, com fonte e estado de revisão. O resultado inclui as evidências usadas em cada critério, valores divergentes, versão e decisão.
+The [eligibility.py](../src/eligibility.py) module evaluates a candidate against a declared policy for period and labels. The JSON input records claims about a proposed release, with source and review status. The result includes the evidence used for each criterion, divergent values, version and decision.
 
 ```bash
 python src/eligibility.py --input experiments/rlw-002-eligibility.json
 python -m unittest discover -s tests -v
 ```
 
-## Semântica
+## Semantics
 
-Os quatro critérios são ano do lançamento, selo, condição de lançamento original e correspondência da gravação. PASS e FAIL são avaliações condicionais dos valores fornecidos; CONFLICT significa que as alternativas não conduzem à mesma decisão, MISSING significa ausência de evidência e UNRESOLVED indica um selo fora da lista cuja filiação ainda pode ser elegível.
+The four criteria are release year, label, original-release status and recording correspondence. PASS and FAIL are conditional evaluations of the supplied values; CONFLICT means the alternatives do not yield the same decision, MISSING means evidence is absent, and UNRESOLVED indicates a label outside the list whose affiliation may still qualify.
 
-ELIGIBLE exige PASS e revisão humana declarada em todos os critérios. INELIGIBLE exige pelo menos um FAIL com todas as evidências daquele critério revisadas. Os demais casos ficam PENDING. O atributo reviewed é uma declaração humana, não uma certificação automática; o programa não verifica URLs, independência das fontes ou autenticidade do áudio. A decisão é por candidato e lançamento proposto, não homologação da equipe. Um ano pode permanecer divergente mesmo que todas as alternativas estejam no recorte. O resultado conserva essa divergência.
+ELIGIBLE requires PASS and declared human review for every criterion. INELIGIBLE requires at least one FAIL with all evidence for that criterion reviewed. Other cases remain PENDING. The reviewed attribute is a human declaration, not automatic certification; the program does not verify URLs, source independence or audio authenticity. Decisions concern individual candidates and proposed releases, not approval of an entire lineup. A year may remain disputed even when all alternatives fall within the scope. The result preserves that discrepancy.
 
-O conjunto piloto usa as 22 gravações já registradas na matriz RLW-002. Apenas o caso de Evaldo Braga contém três afirmações previamente relatadas no arquivo de experimentos, ainda não revisadas neste módulo. Os demais candidatos começam sem evidências. A política declara os selos das seleções existentes para fins de teste, sem presumir vínculo societário ou resolver a Emenda 001. A aceitação de subsidiárias, selos irmãos, escalações, reabertura e congelamento requer módulos posteriores; a política não altera o regulamento.
+The pilot dataset uses the 22 recordings already registered in the RLW-002 matrix. Only Evaldo Braga's case contains three claims previously reported in the experiments file, not yet reviewed in this module. The other candidates start without evidence. The policy declares the labels of existing selections for testing purposes, without presuming corporate affiliation or resolving Amendment 001. Admission of subsidiaries and sister labels, lineups, reopening and freezing require later modules; the policy does not change the rules.
 
-Os testes unitários usam registros sintéticos. O caso real permanece pendente, mesmo quando o ano e o selo são compatíveis com o recorte. O motor não pesquisa fontes automaticamente, não gera descritores ou playlists, não chama IA ou Spotify e não altera a matriz de emparelhamento.
+Unit tests use synthetic records. The real case remains pending even when its year and label are compatible with the scope. The engine does not automatically research sources, generate descriptors or playlists, call AI or Spotify, or change the matching matrix.
