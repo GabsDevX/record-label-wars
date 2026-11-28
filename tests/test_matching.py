@@ -16,6 +16,13 @@ class MatchingTests(unittest.TestCase):
         self.assertEqual(len({j for _, j in pairs}), 11)
         self.assertEqual(sum(self.scores[i][j] >= 50 for i, j in pairs), 7)
 
+    def test_published_assignment_is_optimal(self):
+        # Assignment published in the CCE v0.1 document, p. 13 (a tied optimum).
+        published = [0, 1, 4, 3, 8, 5, 2, 6, 10, 7, 9]
+        self.assertEqual(sorted(published), list(range(11)))
+        self.assertEqual(sum(self.scores[i][j] for i, j in enumerate(published)), 612)
+        self.assertEqual(sum(self.scores[i][j] < 50 for i, j in enumerate(published)), 4)
+
     def test_threshold(self):
         total, pairs = match(self.scores, 50)
         self.assertTrue(all(self.scores[i][j] >= 50 for i, j in pairs))
