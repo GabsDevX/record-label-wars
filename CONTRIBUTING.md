@@ -1,39 +1,37 @@
-<img src="assets/editorial/contributing.svg" alt="Contribuições — participação da comunidade" width="100%">
+<img src="assets/editorial/contributing.svg" alt="Contribuições — propostas, correções e experimentos" width="100%">
 
-Não é preciso ser músico, historiador ou programador para participar. Uma descoberta interessante já pode ser o começo de uma nova experiência.
+Qualquer pessoa que ouça com atenção pode contribuir, e não é preciso ser músico, historiador ou programador para isso. Uma contribuição pode partir de uma associação percebida durante a escuta ou de uma data errada encontrada num encarte. As contribuições se organizam em quatro frentes, cada uma com seu prefixo de issue.
 
-## Formas de contribuir
+## Frentes de contribuição
 
 <table>
-  <tr><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=RLW%3A%20"><img src="assets/editorial/contribute-battle.svg" alt="BATALHAS — Escale artistas e épocas. Abrir issue." width="100%"></a></td><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=AD%3A%20"><img src="assets/editorial/contribute-discovery.svg" alt="DESCOBERTAS — Compartilhe conexões musicais. Abrir issue." width="100%"></a></td></tr>
-  <tr><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=Documenta%C3%A7%C3%A3o%3A%20"><img src="assets/editorial/contribute-history.svg" alt="HISTÓRIA — Investigue registros e fontes. Abrir issue." width="100%"></a></td><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=CCE%3A%20"><img src="assets/editorial/contribute-algorithm.svg" alt="ALGORITMOS — Experimente novos métodos. Abrir issue." width="100%"></a></td></tr>
+  <tr><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=RLW%3A%20"><img src="assets/editorial/contribute-battle.svg" alt="Partidas: recortes, selos e escalações. Abrir issue." width="100%"></a></td><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=AD%3A%20"><img src="assets/editorial/contribute-discovery.svg" alt="Descobertas: relações entre gravações. Abrir issue." width="100%"></a></td></tr>
+  <tr><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=Documenta%C3%A7%C3%A3o%3A%20"><img src="assets/editorial/contribute-history.svg" alt="História: datas, selos, versões e fontes. Abrir issue." width="100%"></a></td><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=CCE%3A%20"><img src="assets/editorial/contribute-algorithm.svg" alt="Algoritmos: critérios, descritores e emparelhamento. Abrir issue." width="100%"></a></td></tr>
 </table>
 
-| | O que você pode trazer |
-|---|---|
-| **01 · Batalhas** | Escale artistas, escolha uma época ou proponha um confronto. [Propor batalha](https://github.com/GabsDevX/record-label-wars/issues/new?title=RLW%3A%20) |
-| **02 · Descobertas** | Compartilhe uma conexão musical que merece ser ouvida. [Registrar descoberta](https://github.com/GabsDevX/record-label-wars/issues/new?title=AD%3A%20) |
-| **03 · História** | Investigue gravadoras, datas, versões e referências discográficas. [Corrigir registro](https://github.com/GabsDevX/record-label-wars/issues/new?title=Documenta%C3%A7%C3%A3o%3A%20) |
-| **04 · Algoritmos** | Proponha critérios, descritores ou métodos de emparelhamento. [Propor experimento](https://github.com/GabsDevX/record-label-wars/issues/new?title=CCE%3A%20) |
+| Frente | Prefixo | O que cabe aqui |
+|---|---|---|
+| **01 · Partidas** | `RLW:` | Novos recortes por selo, época ou país; escalações; confrontos entre catálogos. [Propor partida](https://github.com/GabsDevX/record-label-wars/issues/new?title=RLW%3A%20) |
+| **02 · Descobertas** | `AD:` | Relações entre gravações que justificam ouvi-las lado a lado, com a natureza da relação indicada. [Registrar descoberta](https://github.com/GabsDevX/record-label-wars/issues/new?title=AD%3A%20) |
+| **03 · História** | `Documentação:` | Datas, selos, versões, números de catálogo e referências discográficas, inclusive correções aos registros existentes. [Corrigir registro](https://github.com/GabsDevX/record-label-wars/issues/new?title=Documenta%C3%A7%C3%A3o%3A%20) |
+| **04 · Algoritmos** | `CCE:` | Critérios de elegibilidade, descritores, pesos e métodos de emparelhamento. [Propor experimento](https://github.com/GabsDevX/record-label-wars/issues/new?title=CCE%3A%20) |
 
-## Como registrar uma contribuição
+## O que uma issue deve conter
 
-**01 — Proponha** uma experiência em uma issue, indicando objetivo e recorte.
+Uma boa proposta indica o objetivo e o recorte da experiência, os critérios que pretende aplicar, as referências que a sustentam e o que deseja avaliar. Depois da escuta, as observações podem ser acrescentadas à mesma issue.
 
-**02 — Monte** os critérios, referências e aquilo que deseja avaliar.
+Impressões artísticas são bem-vindas e não precisam de fonte, desde que apareçam como impressões. Afirmações factuais, como datas, selos, créditos ou relações de influência, precisam vir acompanhadas da referência que as sustenta.
 
-**03 — Compartilhe** suas observações. Diferencie sua impressão artística de uma afirmação factual.
-
-[Regulamento](docs/RULES.md) · [Experiências anteriores](experiments/README.md) · [Métodos e pesquisa](docs/RESEARCH.md)
+[Regulamento](docs/RULES.md) · [Partidas anteriores](experiments/README.md) · [Métodos e pesquisa](docs/RESEARCH.md)
 
 ## Conteúdo, direitos e conduta
 
 - Prefira links públicos para fontes lícitas. Não envie áudio, capas, fotografias, letras protegidas, credenciais, dados pessoais de terceiros ou exportações massivas de catálogos.
-- Não faça scraping ou chamadas automatizadas sem autorização. Respeite as condições de acesso e reutilização de cada fonte.
-- Referências a artistas e plataformas não representam parceria, licença, certificação ou endosso. Integrações futuras dependem de revisão dos termos e direitos aplicáveis.
-- Contribua apenas com material que possa licenciar ou cuja reutilização esteja autorizada.
+- Não faça scraping nem chamadas automatizadas sem autorização, e respeite as condições de acesso e reutilização de cada fonte.
+- Mencionar um artista ou uma plataforma não indica parceria, licença, certificação ou endosso. Integrações futuras dependem de revisão dos termos e direitos aplicáveis.
+- Envie apenas material que você possa licenciar ou cuja reutilização esteja autorizada.
 
-Discordâncias artísticas são bem-vindas; ataques pessoais não.
+Discordâncias artísticas são bem-vindas; ataques pessoais, não.
 
 ---
 

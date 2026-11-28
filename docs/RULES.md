@@ -4,21 +4,23 @@
 
 # Regulamento experimental — v0.1
 
-Reconstrução das decisões das primeiras partidas, não padrão definitivo.
+Este regulamento reconstrói as decisões tomadas durante as partidas RLW-001 e RLW-002. Tem caráter experimental e poderá ser revisto à medida que novas partidas exponham casos que ele não cobre.
 
 <img src="../assets/editorial/rules-flow.svg" alt="Recorte, convocação, homologação, escuta e registro." width="100%">
 
 ## Regras da partida
 
-1. Definir modalidade, período e universo elegível antes da convocação.
-2. Na modalidade gravadoras, selecionar até 11 artistas distintos por lado, uma gravação por artista. Não preencher lacunas com gravações inelegíveis.
-3. A gravação deve ter lançamento pelo selo elegível no período. Remasterizações podem representar a gravação de época; regravações posteriores não.
-4. Emenda 001: admitir subsidiárias quando o vínculo empresarial e produtivo estiver documentado no período. Distribuição ou aquisição posterior não basta. Evitar dupla representação do mesmo selo subsidiário.
-5. Emenda 002: reabrir convocação após alterações de elegibilidade antes da homologação; justificar substituições e preservar candidaturas elegíveis. Congelar escalações após início da escuta; correções técnicas da mesma gravação devem ser registradas.
-6. Emenda 003 (proposta exploratória): indicadores de rádio, vendas, jukebox, permanência em paradas e relevância podem informar seleção. Ausência de dados não equivale a zero. Pesos e fontes devem ser explicitados antes do uso.
-7. Separar julgamento estético humano de avaliação documental e indicadores comerciais.
-8. Emparelhamento pode considerar afinidade e finalidade. Permitir candidatos sem par; não forçar confronto de baixa qualidade.
-9. Registrar resultado, escalação, data e versão das regras. Avaliações individuais não são verdades universais.
-10. Escuta externa em serviços autorizados; não distribuir fonogramas.
+1. **Recorte.** A modalidade, o período e o universo elegível são definidos antes da convocação.
+2. **Escalação.** Na modalidade gravadoras, cada lado convoca até 11 artistas distintos, com uma gravação por artista. Vagas que não puderem ser preenchidas com gravações elegíveis permanecem vagas.
+3. **Elegibilidade da gravação.** A gravação deve ter sido lançada pelo selo elegível dentro do período. Uma remasterização pode representar a gravação de época; uma regravação posterior, não.
+4. **Emenda 001 — subsidiárias.** Selos subsidiários são admitidos quando o vínculo empresarial e produtivo com o selo principal estiver documentado no período da partida. Distribuição ou aquisição posterior não basta para estabelecer o vínculo. Deve-se evitar a dupla representação de um mesmo selo subsidiário.
+5. **Emenda 002 — reabertura e congelamento.** Se a elegibilidade de alguma gravação mudar antes da homologação, a convocação é reaberta; as substituições devem ser justificadas, e as candidaturas que continuam elegíveis são preservadas. Iniciada a escuta, as escalações ficam congeladas. Correções técnicas que envolvam a mesma gravação são permitidas e devem ser registradas.
+6. **Emenda 003 — indicadores comerciais (proposta exploratória).** Execução em rádio, vendas, presença em jukebox, permanência em paradas e indicadores de relevância podem informar a seleção. A ausência de dados não equivale a valor zero. Os pesos e as fontes de cada indicador devem ser declarados antes do uso.
+7. **Separação de juízos.** O julgamento estético humano é mantido separado da avaliação documental e dos indicadores comerciais.
+8. **Emparelhamento.** O emparelhamento pode considerar afinidade musical e a finalidade da partida. Candidatos podem ficar sem par; nenhum confronto de baixa qualidade é imposto apenas para completar a chave.
+9. **Registro.** Cada partida registra resultado, escalações, data e versão do regulamento aplicada. Avaliações individuais são registradas como tais e não valem como julgamento coletivo.
+10. **Escuta.** A escuta acontece em serviços autorizados. O laboratório não distribui fonogramas.
 
-Novas regras devem receber versões explícitas, sem retroagir silenciosamente.
+## Alterações
+
+Toda nova regra recebe número de versão explícito. Nenhuma alteração retroage silenciosamente sobre partidas já registradas.
