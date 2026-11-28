@@ -19,11 +19,11 @@ Aqui você pode simplesmente ouvir uma experiência criada por outra pessoa, pro
 
 A energia do rock and roll de Memphis diante do blues e do R&B de Chicago. Onze artistas por lado. Na escuta original, Sun recebeu 4,8 e Chess 4,5. É a avaliação de um ouvinte, não um placar coletivo. E a sua?
 
-<img src="assets/editorial/rlw-002.svg" alt="RLW-002: Brasil versus Estados Unidos, 1971–1973; Philips/Polydor versus Columbia/Epic; 22 faixas." width="100%">
+<img src="assets/editorial/rlw-002.svg" alt="RLW-002: Philips / Polydor (Brasil) versus Columbia / Epic (EUA), 1971–1973; 22 faixas." width="100%">
 
-[▶ Brasil](https://open.spotify.com/playlist/60jvqMWapfyrHSNcI1fffV) &nbsp; · &nbsp; [▶ Estados Unidos](https://open.spotify.com/playlist/1ukdrPz3411V4DVRdXadHa) &nbsp; · &nbsp; [▶ Ouvir intercalado](https://open.spotify.com/playlist/6mijWmPLUiOatLceRoyw2V)
+[▶ Philips / Polydor (BR)](https://open.spotify.com/playlist/60jvqMWapfyrHSNcI1fffV) &nbsp; · &nbsp; [▶ Columbia / Epic (EUA)](https://open.spotify.com/playlist/1ukdrPz3411V4DVRdXadHa) &nbsp; · &nbsp; [▶ Ouvir intercalado](https://open.spotify.com/playlist/6mijWmPLUiOatLceRoyw2V)
 
-Evaldo Braga, Tim Maia, Raul Seixas, Gilberto Gil e outros diante de um repertório norte-americano da mesma época. A sequência intercalada original tem 22 faixas e cerca de 84 minutos. Resultado final em aberto; o pareamento dessa playlist é sequencial, não otimizado.
+Dois recortes da indústria fonográfica entre 1971 e 1973: Philips/Polydor no mercado brasileiro e Columbia/Epic no norte-americano. De Evaldo Braga a Luiz Melodia, a seleção brasileira percorre MPB, soul, rock e música romântica; de The Manhattans a Loggins & Messina, a seleção americana passa por soul, rock, country e pop. São 11 artistas por lado, em 11 rodadas de escuta comparativa. A playlist intercalada reúne 22 faixas em cerca de 84 minutos, na ordem original, não otimizada. Resultado final em aberto; elegibilidade discográfica ainda em auditoria.
 
 [Escalações, critérios e histórico](experiments/README.md) · [Propor uma experiência](https://github.com/GabsDevX/record-label-wars/issues/new)
 
