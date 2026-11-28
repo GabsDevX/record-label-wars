@@ -1,14 +1,14 @@
-<img src="../assets/editorial/archive.svg" alt="Registro das partidas" width="100%">
+<img src="../assets/editorial/archive.svg" alt="Match records" width="100%">
 
-[Início](../README.md) · [Origem](../docs/CONCEPT.md) · [Regulamento](../docs/RULES.md) · [Pesquisa](../docs/RESEARCH.md) · [Direção vigente](../docs/CURRENT_DIRECTION.md) · [Partidas](../experiments/README.md) · [Contribuir](../CONTRIBUTING.md)
+[Home](../README.md) · [Origins](../docs/CONCEPT.md) · [Rules](../docs/RULES.md) · [Research](../docs/RESEARCH.md) · [Current direction](../docs/CURRENT_DIRECTION.md) · [Matches](../experiments/README.md) · [Contribute](../CONTRIBUTING.md)
 
-# Registro das partidas
+# Match records
 
 ## RLW-001 — Sun × Chess, 1954–1959
 
 <img src="../assets/editorial/rlw-001.svg" alt="Sun Records × Chess Records, 1954–1959." width="100%">
 
-Partida encerrada com avaliação individual: Sun 4,8/5, Chess 4,5/5. As notas são de um único ouvinte e não representam julgamento coletivo.
+Match concluded with an individual assessment: Sun 4.8/5, Chess 4.5/5. These ratings are from one listener and do not represent collective judgment.
 
 - [Sun Records](https://open.spotify.com/playlist/1I91FvwNp7GT2vRvBDQJe7)
 - [Chess Records](https://open.spotify.com/playlist/7skDXFwPbz3AzZkC1pFrvO)
@@ -27,42 +27,42 @@ Partida encerrada com avaliação individual: Sun 4,8/5, Chess 4,5/5. As notas s
 | Bill Justis — Raunchy | Sonny Boy Williamson II — Don't Start Me to Talkin' |
 | Carl Mann — Mona Lisa | Clarence Frogman Henry — Ain't Got No Home |
 
-**Impressões.** A seleção da Sun soou mais jovem e enérgica; a da Chess, mais madura e instrumentalmente sofisticada.
+**Impressions.** Sun's selection sounded more youthful and energetic; Chess's more mature and instrumentally sophisticated.
 
-**Pendências.** Ainda falta auditar a edição de cada gravação e a filiação de selo de algumas delas.
+**Outstanding questions.** The edition of each recording and label affiliations for some recordings still require auditing.
 
 ## RLW-002 — Philips/Polydor × Columbia/Epic, 1971–1973
 
 <img src="../assets/editorial/rlw-002.svg" alt="Philips / Polydor × Columbia / Epic, 1971–1973." width="100%">
 
-Seleções montadas; resultado final ainda não registrado. As 22 faixas somavam cerca de 84min41s no experimento inicial.
+Selections assembled; final result not yet recorded. The 22 tracks totaled approximately 84 min 41 s in the initial experiment.
 
-- [Brasil](https://open.spotify.com/playlist/60jvqMWapfyrHSNcI1fffV)
-- [EUA](https://open.spotify.com/playlist/1ukdrPz3411V4DVRdXadHa)
-- [Escalações e matriz experimental](rlw-002-matrix.json)
-- [Playlist intercalada original, 22 faixas](https://open.spotify.com/playlist/6mijWmPLUiOatLceRoyw2V). O link foi recuperado da anotação da p. 7 do documento CCE v0.1. A ordem Brasil[i], EUA[i] foi verificada durante a experiência original e não foi reconferida nesta revisão. A sequência corresponde às escalações, sem atribuição otimizada.
+- [Brazil](https://open.spotify.com/playlist/60jvqMWapfyrHSNcI1fffV)
+- [USA](https://open.spotify.com/playlist/1ukdrPz3411V4DVRdXadHa)
+- [Lineups and experimental matrix](rlw-002-matrix.json)
+- [Original interleaved playlist, 22 tracks](https://open.spotify.com/playlist/6mijWmPLUiOatLceRoyw2V). The link was recovered from the note on p. 7 of the CCE v0.1 document. The Brazil[i], USA[i] order was verified during the original experience and was not rechecked during this revision. The sequence follows the lineups, without optimized assignment.
 
-Em 28/11/2026, durante a publicação inicial do repositório, as quatro seleções (Sun e Chess, da RLW-001; Brasil e EUA, da RLW-002) foram conferidas pela integração do Spotify em um assistente conversacional. Cada uma retornou 11 faixas reproduzíveis, 44 no total, para a conta usada na consulta. A visibilidade pública fora dessa conta não foi testada, e nenhum lançamento original foi confirmado documentalmente. As seleções e a matriz são curadoria experimental, sem valor de homologação discográfica.
+On 28 November 2026, during initial publication of the repository, the four selections (Sun and Chess for RLW-001; Brazil and USA for RLW-002) were checked through Spotify's integration with a conversational assistant. Each returned 11 playable tracks, 44 in total, for the account used in the query. Public visibility outside that account was not tested, and no original release was confirmed through documentary evidence. The selections and matrix represent experimental curation, not discographic approval.
 
-## Modelo de registro
+## Record template
 
-Cada partida deve registrar os campos abaixo. Valores desconhecidos ficam nulos ou marcados como pendentes, sem preenchimento por inferência.
+Each match must record the fields below. Unknown values remain null or marked as pending, rather than being filled by inference.
 
-| Grupo | Campos |
+| Group | Fields |
 |---|---|
-| Partida | ID da partida; data; modalidade; versão das regras; equipes; recorte; objetivo |
-| Gravação | `track_id` interno; artista e nome histórico, quando documentado; título; versão do fonograma; lançamento original; selo |
-| Evidência | fontes e evidência do vínculo; status de elegibilidade; identificadores externos, quando disponíveis e autorizados; link externo |
-| Emparelhamento | descritores e sua procedência; familiaridade declarada, quando pertinente; score e natureza do score; método, parâmetros e versão do algoritmo |
-| Decisão e resultado | decisão de homologação e justificativa; resultado; impressões; divergências; limitações; estado da partida |
+| Match | Match ID; date; format; rule version; teams; scope; objective |
+| Recording | Internal `track_id`; artist and historical name, when documented; title; recording version; original release; label |
+| Evidence | Sources and evidence of affiliation; eligibility status; external identifiers, when available and authorized; external link |
+| Matching | Descriptors and their provenance; declared familiarity, where relevant; score and nature of score; algorithm method, parameters and version |
+| Decision and result | Approval decision and rationale; result; impressions; discrepancies; limitations; match status |
 
-O nome normalizado de um artista não substitui a identificação literal da edição digital. Jorge Ben, por exemplo, é o nome histórico do artista, enquanto Jorge Ben Jor é o nome exibido no streaming. A documentação deve ser verificada antes da homologação.
+An artist's normalized name does not replace the literal identification of the digital edition. Jorge Ben, for example, is the artist's historical name, while Jorge Ben Jor is the name displayed on streaming. Documentation must be verified before approval.
 
-## Pendência documental: Evaldo Braga
+## Outstanding documentary question: Evaldo Braga
 
-Fontes consultadas em 28/11/2026:
+Sources consulted on 28 November 2026:
 
-- [IMMuB — Evaldo Braga](https://immub.org/artista/evaldo-braga): registra o LP *O Ídolo Negro* em 1971, pelo selo Polydor, com número de catálogo 2451 005.
-- [Dicionário Cravo Albin — Evaldo Braga](https://dicionariompb.com.br/artista/evaldo-braga/): situa o primeiro LP, *O Ídolo Negro*, em 1972 e inclui *A Cruz Que Carrego* entre as faixas.
+- [IMMuB — Evaldo Braga](https://immub.org/artista/evaldo-braga): lists the LP *O Ídolo Negro* in 1971, on Polydor, with catalog number 2451 005.
+- [Dicionário Cravo Albin — Evaldo Braga](https://dicionariompb.com.br/artista/evaldo-braga/): dates the first LP, *O Ídolo Negro*, to 1972 and includes *A Cruz Que Carrego* among its tracks.
 
-**Estado:** conflito de data não resolvido. As duas datas caem dentro do recorte da RLW-002, mas o ano exato, o vínculo entre a edição digital e a matriz original e a homologação individual da gravação continuam pendentes.
+**Status:** unresolved date conflict. Both dates fall within the scope of RLW-002, but the exact year, the relationship between the digital edition and the original master, and individual approval of the recording remain pending.

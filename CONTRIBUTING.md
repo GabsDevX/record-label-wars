@@ -1,40 +1,40 @@
-<img src="assets/editorial/contributing.svg" alt="Contribuições — propostas, correções e experimentos" width="100%">
+<img src="assets/editorial/contributing.svg" alt="Contributions — proposals, corrections and experiments" width="100%">
 
-Qualquer pessoa que ouça com atenção pode contribuir, e não é preciso ser músico, historiador ou programador para isso. Uma contribuição pode partir de uma associação percebida durante a escuta ou de uma data errada encontrada num encarte. As contribuições se organizam em quatro frentes, cada uma com seu prefixo de issue.
+Anyone who listens attentively can contribute, without being a musician, historian or programmer. A contribution may begin with an association noticed while listening or an incorrect date found in liner notes. Contributions are organized into four areas, each with its own issue prefix.
 
-## Frentes de contribuição
+## Areas of contribution
 
 <table>
-  <tr><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=RLW%3A%20"><img src="assets/editorial/contribute-battle.svg" alt="Partidas: recortes, selos e escalações. Abrir issue." width="100%"></a></td><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=AD%3A%20"><img src="assets/editorial/contribute-discovery.svg" alt="Descobertas: relações entre gravações. Abrir issue." width="100%"></a></td></tr>
-  <tr><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=Documenta%C3%A7%C3%A3o%3A%20"><img src="assets/editorial/contribute-history.svg" alt="História: datas, selos, versões e fontes. Abrir issue." width="100%"></a></td><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=CCE%3A%20"><img src="assets/editorial/contribute-algorithm.svg" alt="Algoritmos: critérios, descritores e emparelhamento. Abrir issue." width="100%"></a></td></tr>
+  <tr><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=RLW%3A%20"><img src="assets/editorial/contribute-battle.svg" alt="Matches: scopes, labels and lineups. Open issue." width="100%"></a></td><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=AD%3A%20"><img src="assets/editorial/contribute-discovery.svg" alt="Discoveries: relationships between recordings. Open issue." width="100%"></a></td></tr>
+  <tr><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=Documentation%3A%20"><img src="assets/editorial/contribute-history.svg" alt="History: dates, labels, versions and sources. Open issue." width="100%"></a></td><td width="50%"><a href="https://github.com/GabsDevX/record-label-wars/issues/new?title=CCE%3A%20"><img src="assets/editorial/contribute-algorithm.svg" alt="Algorithms: criteria, descriptors and matching. Open issue." width="100%"></a></td></tr>
 </table>
 
-| Frente | Prefixo | O que cabe aqui |
+| Area | Prefix | What belongs here |
 |---|---|---|
-| **01 · Partidas** | `RLW:` | Novos recortes por selo, época ou país; escalações; confrontos entre catálogos. [Propor partida](https://github.com/GabsDevX/record-label-wars/issues/new?title=RLW%3A%20) |
-| **02 · Descobertas** | `AD:` | Relações entre gravações que justificam ouvi-las lado a lado, com a natureza da relação indicada. [Registrar descoberta](https://github.com/GabsDevX/record-label-wars/issues/new?title=AD%3A%20) |
-| **03 · História** | `Documentação:` | Datas, selos, versões, números de catálogo e referências discográficas, inclusive correções aos registros existentes. [Corrigir registro](https://github.com/GabsDevX/record-label-wars/issues/new?title=Documenta%C3%A7%C3%A3o%3A%20) |
-| **04 · Algoritmos** | `CCE:` | Critérios de elegibilidade, descritores, pesos e métodos de emparelhamento. [Propor experimento](https://github.com/GabsDevX/record-label-wars/issues/new?title=CCE%3A%20) |
+| **01 · Matches** | `RLW:` | New scopes by label, era or country; lineups; matches between catalogs. [Propose a match](https://github.com/GabsDevX/record-label-wars/issues/new?title=RLW%3A%20) |
+| **02 · Discoveries** | `AD:` | Relationships between recordings that justify listening to them side by side, with the nature of the relationship indicated. [Record a discovery](https://github.com/GabsDevX/record-label-wars/issues/new?title=AD%3A%20) |
+| **03 · History** | `Documentation:` | Dates, labels, versions, catalog numbers and discographic references, including corrections to existing records. [Correct a record](https://github.com/GabsDevX/record-label-wars/issues/new?title=Documentation%3A%20) |
+| **04 · Algorithms** | `CCE:` | Eligibility criteria, descriptors, weights and matching methods. [Propose an experiment](https://github.com/GabsDevX/record-label-wars/issues/new?title=CCE%3A%20) |
 
-## O que uma issue deve conter
+## What an issue should contain
 
-Uma boa proposta indica o objetivo e o recorte da experiência, os critérios que pretende aplicar, as referências que a sustentam e o que deseja avaliar. Depois da escuta, as observações podem ser acrescentadas à mesma issue.
+A good proposal states the purpose and scope of the experience, the criteria it intends to apply, supporting references and what it seeks to evaluate. After listening, observations can be added to the same issue.
 
-Impressões artísticas são bem-vindas e não precisam de fonte, desde que apareçam como impressões. Afirmações factuais, como datas, selos, créditos ou relações de influência, precisam vir acompanhadas da referência que as sustenta.
+Artistic impressions are welcome and need no sources, provided they are presented as impressions. Factual claims, such as dates, labels, credits or relationships of influence, need accompanying supporting references.
 
-[Regulamento](docs/RULES.md) · [Partidas anteriores](experiments/README.md) · [Métodos e pesquisa](docs/RESEARCH.md)
+[Rules](docs/RULES.md) · [Previous matches](experiments/README.md) · [Methods and research](docs/RESEARCH.md)
 
-## Conteúdo, direitos e conduta
+## Content, rights and conduct
 
-- Prefira links públicos para fontes lícitas. Não envie áudio, capas, fotografias, letras protegidas, credenciais, dados pessoais de terceiros ou exportações massivas de catálogos.
-- Não faça scraping nem chamadas automatizadas sem autorização, e respeite as condições de acesso e reutilização de cada fonte.
-- Mencionar um artista ou uma plataforma não indica parceria, licença, certificação ou endosso. Integrações futuras dependem de revisão dos termos e direitos aplicáveis.
-- Envie apenas material que você possa licenciar ou cuja reutilização esteja autorizada.
+- Prefer public links to lawful sources. Do not submit protected audio, artwork, photographs, lyrics, credentials, third-party personal data or bulk catalog exports.
+- Do not scrape or make automated calls without authorization; respect the access and reuse conditions of each source.
+- Mentioning an artist or platform does not indicate partnership, licensing, certification or endorsement. Future integrations depend on review of applicable terms and rights.
+- Submit only material that you can license or whose reuse is authorized.
 
-Discordâncias artísticas são bem-vindas; ataques pessoais, não.
+Artistic disagreements are welcome; personal attacks are not.
 
 ---
 
-[Voltar ao laboratório](README.md) · [Abrir uma issue](https://github.com/GabsDevX/record-label-wars/issues/new)
+[Return to the laboratory](README.md) · [Open an issue](https://github.com/GabsDevX/record-label-wars/issues/new)
 
 <sub>Record Label Wars</sub>
