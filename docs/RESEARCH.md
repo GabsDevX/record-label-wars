@@ -69,3 +69,7 @@ The subsequent **experience study** preserves the historical A/B/C design descri
 - [SciPy `linear_sum_assignment`](https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.linear_sum_assignment.html): method used in the recalculation presented in the v0.1 document. The Python prototype solves the same problem using exact dynamic programming.
 
 The prototype uses neither audio nor a streaming API. External links do not waive applicable copyright and contractual obligations.
+
+## Complementary research prospectus
+
+[Auditable Curatorial Discovery — CCE Research Thesis & Technical Hypotheses](RESEARCH_THESIS.md) develops the architectural propositions raised in the external assessment of 28 November 2026 into candidate hypotheses, metrics and future AI research directions. It does not supersede the current direction or the validation protocols above.
