@@ -20,7 +20,7 @@ Voluntary contributions support research, software development, experimental val
 
 Scan the QR code using the Binance application.
 
-<img src="assets/binance-pay.png" alt="Binance Pay QR Code" width="280" />
+<img src="assets/binance-pay.jpg" alt="Binance Pay QR Code" width="280" />
 
 ### Cryptocurrency — USDT
 
