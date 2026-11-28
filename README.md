@@ -5,7 +5,7 @@
 
 <p align="center"><code>Python 3.10+</code> &nbsp; <code>MIT</code> &nbsp; <code>Pesquisa musical aberta</code></p>
 
-Record Label Wars é um laboratório aberto de experimentação musical. Reúne descoberta de repertório, história da indústria fonográfica, curadoria, escuta comparativa e um pouco de otimização combinatória. Começou de forma pouco previsível: uma leitura sobre aviação me levou ao jato de Elvis Presley, Elvis me levou a Roy Hamilton, e Roy Hamilton trouxe de volta a lembrança de Evaldo Braga. A comparação entre esses intérpretes virou uma seleção, a seleção pediu regras, e as regras acabaram produzindo as duas primeiras partidas e um problema de emparelhamento que vale a pena estudar com cuidado.
+Record Label Wars é um laboratório aberto de experimentação musical. Reúne descoberta de repertório, história da indústria fonográfica, curadoria, escuta comparativa e um pouco de otimização combinatória. Começou de forma pouco previsível: uma leitura sobre aviação me levou ao Lockheed JetStar de Elvis Presley, Elvis me levou a Roy Hamilton, e Roy Hamilton trouxe de volta a lembrança de Evaldo Braga. A comparação entre esses intérpretes virou uma seleção, a seleção pediu regras, e as regras acabaram produzindo as duas primeiras partidas e um problema de emparelhamento que vale a pena estudar com cuidado.
 
 Cada partida coloca frente a frente dois catálogos definidos por selo, período e, quando for o caso, país. As escalações são ouvidas em serviços de streaming licenciados; o repositório guarda os critérios, as escalações, a matriz de compatibilidade, o código e as pendências documentais. As playlists podem ser ouvidas sem ler mais nada. Quem quiser ir adiante encontra aqui o regulamento, os dados e a metodologia.
 

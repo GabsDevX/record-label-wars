@@ -6,7 +6,7 @@
 
 ## Como o projeto começou
 
-O ponto de partida foi a engenharia do KC-390 e das aeronaves que concorrem com ele. Ao pesquisar celebridades ligadas à aviação, encontrei uma publicação sobre um jato de Elvis Presley convertido em atração itinerante. A história da frota de Elvis me levou de volta às gravações dele e, a partir delas, à forma como sua carreira foi administrada e às influências que ele absorveu.
+O ponto de partida foi a engenharia do KC-390 e das aeronaves que concorrem com ele. Ao pesquisar celebridades ligadas à aviação, encontrei uma publicação sobre o Lockheed JetStar (L-1329) de 1962 que pertenceu a Elvis Presley, o avião do interior em veludo vermelho que ele próprio desenhou. Depois de décadas abandonado no deserto do Novo México e leiloado em 2023, o JetStar teve a fuselagem convertida em motorhome e passou a circular como atração itinerante ([AOPA, 2024](https://www.aopa.org/news-and-media/all-news/2024/july/25/jimmys-world-elvismobile)). A história da frota de Elvis me levou de volta às gravações dele e, a partir delas, à forma como sua carreira foi administrada e às influências que ele absorveu.
 
 Nessa altura, a integração do Spotify com um assistente conversacional permitiu montar playlists com um contexto deliberado, cada faixa escolhida por uma razão. Foi assim que descobri Roy Hamilton, e foi ouvindo Roy Hamilton que me lembrei de Evaldo Braga. A aproximação entre os dois abriu uma comparação mais ampla entre tradições musicais, da qual nasceu a seleção Brasil × EUA. Antes dela, a partida Sun × Chess já tinha dado forma ao regulamento.
 
