@@ -5,7 +5,13 @@
 
 <p align="center"><code>Python 3.10+</code> &nbsp; <code>MIT</code> &nbsp; <code>Pesquisa musical aberta</code></p>
 
-Record Label Wars é um laboratório aberto de experimentação musical. Reúne descoberta de repertório, história da indústria fonográfica, curadoria, escuta comparativa e um pouco de otimização combinatória. Começou de forma pouco previsível: uma leitura sobre aviação me levou ao Lockheed JetStar de Elvis Presley, Elvis me levou a Roy Hamilton, e Roy Hamilton trouxe de volta a lembrança de Evaldo Braga. A comparação entre esses intérpretes virou uma seleção, a seleção pediu regras, e as regras acabaram produzindo as duas primeiras partidas e um problema de emparelhamento que vale a pena estudar com cuidado.
+Record Label Wars é um laboratório aberto de experimentação musical que reúne descoberta de repertório, história da indústria fonográfica, curadoria, escuta comparativa e otimização combinatória.
+
+O projeto surgiu durante uma investigação sobre aviação que me levou ao Lockheed JetStar de Elvis Presley. O interesse pela trajetória do artista, pela administração de sua carreira e por suas referências musicais levou-me a conhecer Roy Hamilton, cantor norte-americano de rhythm and blues e gospel cuja interpretação exerceu influência sobre Elvis, particularmente em suas baladas.
+
+A intensidade vocal e a dramaticidade das interpretações de Hamilton despertaram minha lembrança de Evaldo Braga, cantor brasileiro conhecido como "O Ídolo Negro", que alcançou projeção nacional no início dos anos 1970 com seu repertório romântico. A afinidade que percebi entre os dois intérpretes despertou meu interesse pelas aproximações estéticas entre a música brasileira e a norte-americana, bem como pelas gravadoras que participaram da formação dessas tradições.
+
+Dessa exploração surgiram as primeiras seleções comparativas, a elaboração de critérios curatoriais e, posteriormente, a investigação de métodos computacionais de seleção e emparelhamento de gravações.
 
 Cada partida coloca frente a frente dois catálogos definidos por selo, período e, quando for o caso, país. As escalações são ouvidas em serviços de streaming licenciados; o repositório guarda os critérios, as escalações, a matriz de compatibilidade, o código e as pendências documentais. As playlists podem ser ouvidas sem ler mais nada. Quem quiser ir adiante encontra aqui o regulamento, os dados e a metodologia.
 
