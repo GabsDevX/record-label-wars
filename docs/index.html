@@ -3,49 +3,36 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Explore the original RLW-002 compatibility matrix and exact matching engine.">
-<title>CCE Live Lab — Record Label Wars</title>
-<link rel="stylesheet" href="styles.css">
-<script type="module" src="app.js"></script>
+<meta name="description" content="Explore the Brazilian and American catalogs of RLW-002 through an interactive matching experiment.">
+<title>Record Label Wars — Live Lab</title>
+<link rel="stylesheet" href="experience.css">
+<script type="module" src="experience.mjs"></script>
 </head>
 <body>
-<header class="top"><div class="shell nav"><a class="brand" href="https://github.com/GabsDevX/record-label-wars">RLW <span>/</span> LIVE LAB</a><nav aria-label="Project links"><a href="https://github.com/GabsDevX/record-label-wars">Repository ↗</a><a href="https://github.com/GabsDevX/record-label-wars/blob/main/docs/RESEARCH.md">Research ↗</a></nav></div></header>
-<main class="shell">
-<section class="hero"><div><p class="eyebrow">VOL. I / EXPERIMENTAL SESSIONS / RLW-002</p><h1>Competitive<br>Catalog Engine<span>.</span></h1><p class="intro">Explore how a fixed catalog changes when an exact assignment replaces the original listening order.</p></div><div class="disc" aria-hidden="true"><div><b>CCE</b><i></i><small>33⅓ / RLW</small></div></div></section>
-<div class="notice" id="status" role="status">Loading versioned experimental data…</div>
-<noscript><p>This demonstration requires JavaScript. The original Python engine and data remain available in the repository.</p></noscript>
-<div id="lab" hidden>
-<section class="panel" aria-labelledby="controls-title">
-<div class="section-head"><div><p class="eyebrow">01 / CONTROL ROOM</p><h2 id="controls-title">Assignment</h2></div><span class="tag" id="version"></span></div>
-<p class="muted">Philips / Polydor (Brazil) × Columbia / Epic (USA) · 1971–1973</p>
-<fieldset class="modes"><legend class="sr-only">Assignment mode</legend>
-<label><input type="radio" name="mode" value="sequential"><span>Sequential</span></label>
-<label><input type="radio" name="mode" value="optimal"><span>Full optimum</span></label>
-<label><input type="radio" name="mode" value="threshold" checked><span>Threshold matching</span></label>
-</fieldset>
-<div class="slider"><div><label for="threshold">Minimum compatibility</label><output id="threshold-value" for="threshold">50</output></div><input id="threshold" type="range" min="0" max="100" step="1" value="50"><div class="range-label"><span>0</span><span>100</span></div></div>
-<p class="muted" id="mode-note"></p>
-<div class="metrics" aria-live="polite"><div><span>Total score</span><strong id="total">—</strong></div><div><span>Pairs</span><strong id="pairs-count">—</strong></div><div><span>Mean score</span><strong id="mean">—</strong></div></div>
-<div class="comparison"><div><span>Sequential baseline</span><b id="baseline"></b></div><div><span>Full optimum</span><b id="optimum"></b></div><div><span>Current assignment</span><b id="current"></b></div></div>
-<p class="muted small">Totals and means must be read with pair counts. The threshold mode may leave candidates unmatched. Scores are not votes or artistic merit.</p>
-</section>
-<section class="panel" aria-labelledby="results-title">
-<div class="section-head"><div><p class="eyebrow">02 / TRACK LIST</p><h2 id="results-title">Selected pairs</h2></div><span class="tag" id="elig-summary"></span></div>
-<p class="muted">Documentary eligibility is evaluated separately from matching. This historical experiment does not filter by eligibility; pending and ineligible candidates are not approved for a real match.</p>
-<div class="playlist"><a href="https://open.spotify.com/playlist/60jvqMWapfyrHSNcI1fffV" target="_blank" rel="noopener noreferrer">Brazil playlist ↗</a><a href="https://open.spotify.com/playlist/1ukdrPz3411V4DVRdXadHa" target="_blank" rel="noopener noreferrer">USA playlist ↗</a></div>
-<p class="small muted">External playlists retain their original order. Individual recording links are not independently verified.</p>
-<div class="pairs" id="pairs"></div>
-<details id="changes"><summary>Changes from full optimum</summary><div id="change-list"></div></details>
-<details id="unmatched"><summary>Unmatched candidates</summary><div id="unmatched-list"></div></details>
-</section>
-<section class="panel" aria-labelledby="matrix-title">
-<div class="section-head"><div><p class="eyebrow">03 / SCORE ARCHIVE</p><h2 id="matrix-title">Compatibility matrix</h2></div><span class="tag" id="matrix-size"></span></div>
-<p class="muted">Select any cell to inspect its stored score and documentary checks. Green outlines identify the current assignment; faded cells fall below the active threshold.</p>
-<div class="heat-scroll" tabindex="0" aria-label="Scrollable compatibility matrix"><table id="heatmap"></table></div>
-<div class="legend"><span>0</span><span class="gradient"></span><span>100</span></div>
-<div id="inspect" class="inspect" aria-live="polite"><h3>Inspect a matrix cell</h3><p>Choose a score using a mouse, touch or keyboard.</p></div>
-</section>
+<header class="site-header"><div class="wrap nav"><a class="brand" href="index.html" translate="no">RECORD LABEL <span>WARS</span></a><nav aria-label="Project"><a href="technical.html" data-t="lab">Technical Lab</a><a href="https://github.com/GabsDevX/record-label-wars/blob/main/SUPPORT.md" data-t="support">Support</a><div class="languages" aria-label="Language"><button type="button" id="en" lang="en" aria-pressed="true">EN</button><button type="button" id="pt" lang="pt-BR" aria-pressed="false">PT</button></div></nav></div></header>
+<main class="wrap">
+<section class="hero"><p class="eyebrow" translate="no">VOL. I / SESSION 002 / 1971–1973</p><h1 data-t="headline">Brazil meets<br>America.</h1><p class="intro" data-t="intro">Explore two record catalogs, one pair of songs at a time.</p><div class="catalogs"><div><span data-t="br">BRAZIL</span><b translate="no">Philips / Polydor</b></div><div><span data-t="us">UNITED STATES</span><b translate="no">Columbia / Epic</b></div></div></section>
+<p id="status" role="status" data-t="loading">Loading the session…</p>
+<noscript><p>JavaScript is required. <a href="https://github.com/GabsDevX/record-label-wars">Repository</a></p></noscript>
+<div id="session" hidden>
+<section class="stage" aria-labelledby="round-title">
+<div class="stage-head"><div><p class="eyebrow" data-t="selection">THE SELECTION</p><h2 id="round-title" aria-live="polite"></h2></div><span class="score" id="affinity"></span></div>
+<div class="duo" id="duo">
+<article class="record left"><div class="art" aria-hidden="true"><span class="art-label" translate="no">RLW / BR</span><div class="vinyl"><span id="br-initials"></span></div><span class="art-bottom" translate="no">EXPERIMENTAL SESSIONS</span></div><div class="record-copy"><p class="side" data-t="br">BRAZIL</p><h3 id="br-artist" translate="no"></h3><p id="br-track" translate="no"></p><a class="listen" href="https://open.spotify.com/playlist/60jvqMWapfyrHSNcI1fffV" target="_blank" rel="noopener noreferrer" data-t="playlist">Open catalog playlist ↗</a></div></article>
+<article class="record right"><div class="art" aria-hidden="true"><span class="art-label" translate="no">RLW / US</span><div class="vinyl"><span id="us-initials"></span></div><span class="art-bottom" translate="no">EXPERIMENTAL SESSIONS</span></div><div class="record-copy"><p class="side" data-t="us">UNITED STATES</p><h3 id="us-artist" translate="no"></h3><p id="us-track" translate="no"></p><a class="listen" href="https://open.spotify.com/playlist/1ukdrPz3411V4DVRdXadHa" target="_blank" rel="noopener noreferrer" data-t="playlist">Open catalog playlist ↗</a></div></article>
 </div>
-<footer><p>Historical illustrative scores. No acoustic analysis or descriptor reconstruction. No hosted audio, accounts or listener tracking. This is a technical demonstration, not the listening interface planned for Demo 05.</p><a href="https://github.com/GabsDevX/record-label-wars/blob/main/docs/ROADMAP.md">Development roadmap ↗</a> · <a href="https://github.com/GabsDevX/record-label-wars/blob/main/LICENSE">MIT · Original code ↗</a></footer>
+<p id="empty" hidden data-t="empty">No pairs meet this minimum score. Try a lower setting.</p>
+<div class="transport"><button id="prev" type="button" data-t="previous">← Previous</button><div id="round-dots" class="dots" role="group" aria-label="Rounds"></div><button id="next" type="button" data-t="next">Next →</button></div>
+<p class="subtle" data-t="artnote">Original graphic sleeves, not album covers. Playlists open externally in their original order.</p>
+</section>
+<section class="controls" aria-labelledby="control-title"><div><p class="eyebrow" data-t="customize">EXPLORE THE CATALOG</p><h2 id="control-title" data-t="choose">Choose the pairing style</h2></div>
+<fieldset class="modes"><legend class="sr-only" data-t="choose">Choose the pairing style</legend><label><input type="radio" name="mode" value="sequential"><span data-t="original">Original order</span></label><label><input type="radio" name="mode" value="optimal"><span data-t="all">Pair all tracks</span></label><label><input type="radio" name="mode" value="threshold" checked><span data-t="selective">Selective pairing</span></label></fieldset>
+<div id="slider-box"><div class="range-head"><label for="threshold" data-t="minimum">Minimum compatibility</label><output id="threshold-value" for="threshold">50</output></div><input id="threshold" type="range" min="0" max="100" value="50" step="1"><div class="range-head subtle"><span data-t="broad">Broader selection</span><span data-t="strict">Stricter selection</span></div></div>
+<p id="mode-note" class="subtle"></p>
+</section>
+<section class="disclosure"><p data-t="notice">This is a historical matching experiment using illustrative curatorial scores, not measured musical similarity. Recording identity and eligibility remain under review.</p><a href="technical.html" data-t="details">Explore the calculations and documentary evidence ↗</a></section>
+</div>
 </main>
-</body></html>
+<footer class="wrap"><a href="https://github.com/GabsDevX/record-label-wars" data-t="repo">Repository ↗</a><a href="https://github.com/GabsDevX/record-label-wars/blob/main/docs/RESEARCH.md" data-t="research">Research ↗</a><span data-t="footer">Independent open-source experiment · No hosted audio or listener tracking.</span></footer>
+</body>
+</html>
