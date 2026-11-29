@@ -1,0 +1,289 @@
+{
+  "schema_version": "0.2",
+  "experiment": "RLW-002",
+  "kind": "derived diagnostic summary; not identity evidence approval",
+  "queried_at": "2026-11-29T00:42:25.412888+00:00",
+  "source": {
+    "run_id": 46207085982,
+    "artifact": "rlw-002-catalog-probe-v02",
+    "report_sha256": "8ea7efacdc86d62789bae339079fd47cf55cac24775aa8e0a864e3403411aa8c",
+    "cache_sha256": "0305a983fe26eed884de58559c2274408546b9c22c3458f61ad141b189add5a2",
+    "url": "https://github.com/GabsDevX/record-label-wars/actions/runs/46207085982"
+  },
+  "summary": {
+    "entries": 22,
+    "successful_searches": 22,
+    "complete_searches": 19,
+    "partial_searches": 3,
+    "entries_with_period_front_art": 11,
+    "entries_with_release_errors": 3,
+    "entries_with_name_title_match": 22,
+    "entries_with_multiple_name_title_matches": 21,
+    "entries_with_reported_front_art": 21,
+    "entries_with_artwork_errors": 0,
+    "historical_identities_approved": 0,
+    "artwork_rights_approved": 0,
+    "initial_cache_entries": 121,
+    "cache_hits": 121,
+    "network_attempts": 100,
+    "cooldown_waits": 5,
+    "deferred_calls": 0,
+    "final_cache_entries": 192
+  },
+  "entries": [
+    {
+      "track_id": "rlw002-br-01",
+      "search_status": "OK",
+      "name_title_leads": 7,
+      "front_art_reported": true,
+      "period_front_art_reported": true,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-br-02",
+      "search_status": "OK",
+      "name_title_leads": 10,
+      "front_art_reported": true,
+      "period_front_art_reported": true,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-br-03",
+      "search_status": "OK",
+      "name_title_leads": 10,
+      "front_art_reported": true,
+      "period_front_art_reported": false,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-br-04",
+      "search_status": "OK",
+      "name_title_leads": 10,
+      "front_art_reported": true,
+      "period_front_art_reported": false,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-br-05",
+      "search_status": "OK",
+      "name_title_leads": 10,
+      "front_art_reported": true,
+      "period_front_art_reported": false,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-br-06",
+      "search_status": "OK",
+      "name_title_leads": 6,
+      "front_art_reported": true,
+      "period_front_art_reported": true,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-br-07",
+      "search_status": "OK",
+      "name_title_leads": 4,
+      "front_art_reported": true,
+      "period_front_art_reported": false,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-br-08",
+      "search_status": "OK",
+      "name_title_leads": 10,
+      "front_art_reported": true,
+      "period_front_art_reported": true,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-br-09",
+      "search_status": "OK",
+      "name_title_leads": 10,
+      "front_art_reported": true,
+      "period_front_art_reported": true,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-br-10",
+      "search_status": "OK",
+      "name_title_leads": 4,
+      "front_art_reported": true,
+      "period_front_art_reported": true,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-br-11",
+      "search_status": "OK",
+      "name_title_leads": 10,
+      "front_art_reported": true,
+      "period_front_art_reported": true,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-us-01",
+      "search_status": "OK",
+      "name_title_leads": 3,
+      "front_art_reported": true,
+      "period_front_art_reported": false,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-us-02",
+      "search_status": "OK",
+      "name_title_leads": 10,
+      "front_art_reported": true,
+      "period_front_art_reported": true,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-us-03",
+      "search_status": "OK",
+      "name_title_leads": 10,
+      "front_art_reported": false,
+      "period_front_art_reported": false,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-us-04",
+      "search_status": "OK",
+      "name_title_leads": 10,
+      "front_art_reported": true,
+      "period_front_art_reported": true,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-us-05",
+      "search_status": "OK",
+      "name_title_leads": 10,
+      "front_art_reported": true,
+      "period_front_art_reported": false,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-us-06",
+      "search_status": "OK",
+      "name_title_leads": 11,
+      "front_art_reported": true,
+      "period_front_art_reported": false,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": [
+        "HTTP 503"
+      ]
+    },
+    {
+      "track_id": "rlw002-us-07",
+      "search_status": "OK",
+      "name_title_leads": 11,
+      "front_art_reported": true,
+      "period_front_art_reported": false,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-us-08",
+      "search_status": "PARTIAL",
+      "name_title_leads": 10,
+      "front_art_reported": true,
+      "period_front_art_reported": true,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [
+        "period: HTTP 503"
+      ],
+      "release_errors": [
+        "HTTP 503"
+      ]
+    },
+    {
+      "track_id": "rlw002-us-09",
+      "search_status": "OK",
+      "name_title_leads": 10,
+      "front_art_reported": true,
+      "period_front_art_reported": false,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [],
+      "release_errors": []
+    },
+    {
+      "track_id": "rlw002-us-10",
+      "search_status": "PARTIAL",
+      "name_title_leads": 10,
+      "front_art_reported": true,
+      "period_front_art_reported": false,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [
+        "period: HTTP 503"
+      ],
+      "release_errors": [
+        "HTTP 503"
+      ]
+    },
+    {
+      "track_id": "rlw002-us-11",
+      "search_status": "PARTIAL",
+      "name_title_leads": 1,
+      "front_art_reported": true,
+      "period_front_art_reported": true,
+      "review_status": "PENDING",
+      "rights_status": "UNKNOWN",
+      "search_errors": [
+        "general: HTTP 503"
+      ],
+      "release_errors": []
+    }
+  ]
+}

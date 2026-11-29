@@ -7,28 +7,48 @@ on:
       - 'tests/test_catalog_probe.py'
       - '.github/workflows/catalog-probe.yml'
   workflow_dispatch:
+    inputs:
+      resume_run_id:
+        description: 'Optional prior catalog diagnostic run ID'
+        required: false
+        type: string
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 12
+    timeout-minutes: 25
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
         with:
           python-version: '3.12'
       - name: Offline unit tests
         run: python -m unittest discover -s tests -p test_catalog_probe.py -v
-      - name: Query public catalogs
-        run: python scripts/catalog_probe.py --output catalog-probe.json
-      - name: Upload diagnostic report
-        if: always()
-        uses: actions/upload-artifact@v4
+      - name: Restore prior response cache
+        if: github.event_name == 'workflow_dispatch' && inputs.resume_run_id != ''
+        uses: actions/download-artifact@v5
         with:
-          name: rlw-002-catalog-probe
-          path: catalog-probe.json
+          name: rlw-002-catalog-probe-v02
+          run-id: ${{ inputs.resume_run_id }}
+          github-token: ${{ github.token }}
+          path: prior-probe
+      - name: Prepare restored cache
+        if: github.event_name == 'workflow_dispatch' && inputs.resume_run_id != ''
+        run: cp prior-probe/catalog-response-cache.json catalog-response-cache.json
+      - name: Query public catalogs
+        if: github.event_name == 'workflow_dispatch'
+        run: python scripts/catalog_probe.py --output catalog-probe.json --cache catalog-response-cache.json
+      - name: Upload diagnostic report
+        if: always() && github.event_name == 'workflow_dispatch'
+        uses: actions/upload-artifact@v6
+        with:
+          name: rlw-002-catalog-probe-v02
+          path: |
+            catalog-probe.json
+            catalog-response-cache.json
           if-no-files-found: warn
           retention-days: 14
