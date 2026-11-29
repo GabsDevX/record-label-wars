@@ -48,15 +48,20 @@ class Client:
         self.cache = (json.loads(self.cache_path.read_text(encoding="utf-8"))
                       if self.cache_path and self.cache_path.exists() else {})
         self.blocked_hosts = set()
+        self.cache_hits = 0
+        self.network_attempts = 0
+        self.initial_cache_entries = len(self.cache)
 
     def get(self, url):
         if url in self.cache:
+            self.cache_hits += 1
             return self.cache[url]
         host = urlsplit(url).netloc
         if host in self.blocked_hosts:
             return {"status": "ERROR", "error": "HOST_COOLDOWN"}
         for attempt in range(3):
             time.sleep(1.5)
+            self.network_attempts += 1
             delay = retry_delay(None, attempt)
             try:
                 request = Request(url, headers={"User-Agent": UA,
@@ -251,6 +256,10 @@ def main():
               "leads:", sum(x["name_title_match"] for x in row["recordings"]),
               "front:", any(x["front_references"] for x in row["artwork_checks"]), flush=True)
     summary = summarize(rows)
+    summary.update(initial_cache_entries=client.initial_cache_entries,
+                   cache_hits=client.cache_hits,
+                   network_attempts=client.network_attempts,
+                   final_cache_entries=len(client.cache))
     report = {"schema_version": "0.2", "experiment": data["experiment"],
               "queried_at": datetime.now(timezone.utc).isoformat(),
               "method": "Up to 10 hits per general and period search, four release lookups and three artwork checks per entry; not exhaustive.",

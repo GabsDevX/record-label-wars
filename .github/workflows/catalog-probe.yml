@@ -7,9 +7,15 @@ on:
       - 'tests/test_catalog_probe.py'
       - '.github/workflows/catalog-probe.yml'
   workflow_dispatch:
+    inputs:
+      resume_run_id:
+        description: 'Optional prior catalog diagnostic run ID'
+        required: false
+        type: string
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   probe:
@@ -22,6 +28,17 @@ jobs:
           python-version: '3.12'
       - name: Offline unit tests
         run: python -m unittest discover -s tests -p test_catalog_probe.py -v
+      - name: Restore prior response cache
+        if: (github.event_name == 'pull_request' && github.event.pull_request.number == 20 && github.event.pull_request.head.repo.full_name == github.repository) || (github.event_name == 'workflow_dispatch' && inputs.resume_run_id != '')
+        uses: actions/download-artifact@v5
+        with:
+          name: rlw-002-catalog-probe-v02
+          run-id: ${{ inputs.resume_run_id || '46205560325' }}
+          github-token: ${{ github.token }}
+          path: prior-probe
+      - name: Prepare restored cache
+        if: (github.event_name == 'pull_request' && github.event.pull_request.number == 20 && github.event.pull_request.head.repo.full_name == github.repository) || (github.event_name == 'workflow_dispatch' && inputs.resume_run_id != '')
+        run: cp prior-probe/catalog-response-cache.json catalog-response-cache.json
       - name: Query public catalogs
         run: python scripts/catalog_probe.py --output catalog-probe.json --cache catalog-response-cache.json
       - name: Upload diagnostic report
