@@ -47,7 +47,10 @@ class Client:
         self.cache_path = Path(cache_path) if cache_path else None
         self.cache = (json.loads(self.cache_path.read_text(encoding="utf-8"))
                       if self.cache_path and self.cache_path.exists() else {})
-        self.blocked_hosts = set()
+        self.cooldowns = {}
+        self.cooldown_waits = 0
+        self.cooldown_budget = 180
+        self.deferred_calls = 0
         self.cache_hits = 0
         self.network_attempts = 0
         self.initial_cache_entries = len(self.cache)
@@ -57,10 +60,18 @@ class Client:
             self.cache_hits += 1
             return self.cache[url]
         host = urlsplit(url).netloc
-        if host in self.blocked_hosts:
-            return {"status": "ERROR", "error": "HOST_COOLDOWN"}
+        remaining = self.cooldowns.get(host, 0) - time.monotonic()
+        if remaining > 0:
+            if remaining > self.cooldown_budget:
+                self.deferred_calls += 1
+                return {"status": "ERROR", "error": "HOST_COOLDOWN",
+                        "retry_after_seconds": round(remaining, 1)}
+            self.cooldown_budget -= remaining
+            self.cooldown_waits += 1
+            time.sleep(remaining)
+        self.cooldowns.pop(host, None)
         for attempt in range(3):
-            time.sleep(1.5)
+            time.sleep(2.5)
             self.network_attempts += 1
             delay = retry_delay(None, attempt)
             try:
@@ -79,8 +90,13 @@ class Client:
                 if exc.code == 429 and not header:
                     delay = 60
                 if delay > 30 or (attempt == 2 and (header or exc.code == 429)):
-                    self.blocked_hosts.add(host)
-                    break
+                    self.cooldowns[host] = time.monotonic() + delay
+                    result["retry_after_seconds"] = delay
+                    if attempt == 2 or delay > self.cooldown_budget:
+                        break
+                    self.cooldown_budget -= delay
+                    self.cooldown_waits += 1
+                    self.cooldowns.pop(host, None)
             except (URLError, TimeoutError, ValueError) as exc:
                 result = {"status": "ERROR", "error": type(exc).__name__}
             if attempt < 2:
@@ -151,6 +167,8 @@ def probe(candidate, client, policy=None):
                                     if x.get("id") not in seen)
         else:
             record["error"] = result.get("error")
+            if "retry_after_seconds" in result:
+                record["retry_after_seconds"] = result["retry_after_seconds"]
         row["searches"].append(record)
     ok = sum(x["status"] == "OK" for x in row["searches"])
     row["search_status"] = "OK" if ok == len(queries) else "PARTIAL" if ok else "ERROR"
@@ -201,6 +219,8 @@ def probe(candidate, client, policy=None):
             merged.update({key: check[key] for key in ("date", "country", "labels", "secondary_types")})
         else:
             check["error"] = answer.get("error")
+            if "retry_after_seconds" in answer:
+                check["retry_after_seconds"] = answer["retry_after_seconds"]
         check["in_period"] = in_period(merged.get("date"), years)
         row["release_checks"].append(check)
         enriched.append(merged)
@@ -259,6 +279,8 @@ def main():
     summary.update(initial_cache_entries=client.initial_cache_entries,
                    cache_hits=client.cache_hits,
                    network_attempts=client.network_attempts,
+                   cooldown_waits=client.cooldown_waits,
+                   deferred_calls=client.deferred_calls,
                    final_cache_entries=len(client.cache))
     report = {"schema_version": "0.2", "experiment": data["experiment"],
               "queried_at": datetime.now(timezone.utc).isoformat(),
