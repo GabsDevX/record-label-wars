@@ -1,0 +1,34 @@
+name: Catalog coverage diagnostic
+
+on:
+  pull_request:
+    paths:
+      - 'scripts/catalog_probe.py'
+      - 'tests/test_catalog_probe.py'
+      - '.github/workflows/catalog-probe.yml'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Offline unit tests
+        run: python -m unittest discover -s tests -p test_catalog_probe.py -v
+      - name: Query public catalogs
+        run: python scripts/catalog_probe.py --output catalog-probe.json
+      - name: Upload diagnostic report
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: rlw-002-catalog-probe
+          path: catalog-probe.json
+          if-no-files-found: warn
+          retention-days: 14
