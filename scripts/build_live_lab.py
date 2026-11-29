@@ -35,7 +35,8 @@ def build():
             result[key].append(assess(c, evidence['policies'][team]))
     if used != set(by_key):
         raise ValueError('unmapped eligibility candidates')
-    for name in ('index.html', 'styles.css', 'app.js', 'matching.mjs'):
+    for name in ('index.html', 'technical.html', 'styles.css', 'app.js', 'matching.mjs',
+                 'experience.css', 'experience.mjs'):
         shutil.copyfile(ROOT / 'docs' / name, site / name)
     shutil.copyfile(matrix_path, data / 'matrix.json')
     (data / 'eligibility.json').write_text(json.dumps(result, ensure_ascii=False, indent=2) + '\n', encoding='utf-8')
