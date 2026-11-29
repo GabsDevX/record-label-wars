@@ -1,0 +1,54 @@
+name: Catalog registry snapshot
+
+on:
+  pull_request:
+    paths:
+      - 'src/catalog_registry.py'
+      - 'tests/test_catalog_registry.py'
+      - '.github/workflows/catalog-registry.yml'
+  workflow_dispatch:
+    inputs:
+      source_run_id:
+        description: 'Run ID containing rlw-002-catalog-probe-v02'
+        required: true
+        type: string
+      report_sha256:
+        description: 'Expected report SHA-256'
+        required: true
+        type: string
+
+permissions:
+  contents: read
+  actions: read
+
+jobs:
+  registry:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: '3.12'
+      - name: Offline tests
+        run: python -m unittest discover -s tests -p test_catalog_registry.py -v
+      - name: Restore frozen source report
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'feature/demo-02-catalog-registry')
+        uses: actions/download-artifact@v5
+        with:
+          name: rlw-002-catalog-probe-v02
+          run-id: ${{ inputs.source_run_id || '46207085982' }}
+          github-token: ${{ github.token }}
+          path: probe-source
+      - name: Build registry from frozen source
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'feature/demo-02-catalog-registry')
+        env:
+          EXPECTED_SHA: ${{ inputs.report_sha256 || '8ea7efacdc86d62789bae339079fd47cf55cac24775aa8e0a864e3403411aa8c' }}
+        run: python -m src.catalog_registry --report probe-source/catalog-probe.json --sha256 "$EXPECTED_SHA" --output catalog-registry.json
+      - name: Upload registry
+        if: github.event_name == 'workflow_dispatch' || (github.event_name == 'pull_request' && github.event.pull_request.head.repo.full_name == github.repository && github.head_ref == 'feature/demo-02-catalog-registry')
+        uses: actions/upload-artifact@v6
+        with:
+          name: rlw-002-catalog-registry
+          path: catalog-registry.json
+          retention-days: 90
